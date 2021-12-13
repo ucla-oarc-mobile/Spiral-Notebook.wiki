@@ -34,6 +34,27 @@ Figure 2.0
 ### Photos from Gallery
 * To add photos from the phone, tap the “Photo from Gallery” button and then tap the “Choose Photo(s)” button. (Figure 2.1)
 
+![Photos from gallery](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Photo%20Video.png)
+
+Figure 2.1
+
+* Allow Spiral Notebook app to access all photos and then tap the photo(s) you want to add.
+
+**Note:** If you did not allow access to photos from the app, you would need to go to the phone’s Settings > Spiral Notebook > Photos and select “All Photos”.
+
+* Tap the “Add” button. (Figure 2.2)
+
+![Select photos from gallery](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20photos%20from%20gallery.png)
+
+Figure 2.2
+
+* Repeat the steps above to add more photos.
+### Capture Live Photos
+* To capture a live photo, tap the “Capture Photo” button and then “Choose Photo(s)”.
+
+**Note:** If you did not allow access to the camera from the app, you would need to go to the phone’s Settings > Spiral Notebook and turn on the “Camera”. (Figure 2.3)
+
+
 
 
 
