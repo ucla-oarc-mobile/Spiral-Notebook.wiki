@@ -27,6 +27,14 @@ Figure 1.3
 ## Adding Photos 
 * Go to the Home page, select a Portfolio and then tap the “Add Photo/Video” button. (Figure 2.0)
 
+![Add photo/video button](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Photo%20Video.png)
+
+Figure 2.0
+
+### Photos from Gallery
+* To add photos from the phone, tap the “Photo from Gallery” button and then tap the “Choose Photo(s)” button. (Figure 2.1)
+
+
 
 
 
