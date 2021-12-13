@@ -4,5 +4,12 @@ The Spiral Notebook application can be installed from the Apple App and Google P
 ## Launching the Spiral Notebook Mobile App
 1. To open the app tap on the Spiral Notebook app icon on your mobile device home screen.
 2. The first time you open the app you will see the Spiral Notebook login page (Figure 1.1). Please log in using your email and password credentials.
+![Login page](https://github.com/ucla/Spiral-Notebook/blob/main/Login.png)
+Figure 1.1
+## Resetting Password
+1. If you forget your password and are unable to login to your account please tap “Forgot Password?” link. Enter your email address and then tap the “Submit” button. (Figure 1.2)
+**Note:** Make sure to enter the email address associated with your Spiral Notebook teacher account.
+
+
 
 
