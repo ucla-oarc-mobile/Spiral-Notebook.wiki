@@ -54,6 +54,20 @@ Figure 2.2
 
 **Note:** If you did not allow access to the camera from the app, you would need to go to the phone’s Settings > Spiral Notebook and turn on the “Camera”. (Figure 2.3)
 
+![Capture photo](https://github.com/ucla/Spiral-Notebook/blob/main/Photos%20from%20gallery.png)
+
+Figure 2.3
+* Take a photo and then tap “Use Photo”
+* Repeat the steps above to capture another photo.
+## Adding Videos
+### Videos from Gallery
+* To add videos from the phone, tap the “Video from Gallery” button and then tap the “Choose Video(s)” button. (Figure 2.4)
+
+![Video from gallery](https://github.com/ucla/Spiral-Notebook/blob/main/Video%20from%20gallery.png)
+
+
+
+
 
 
 
