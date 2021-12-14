@@ -116,6 +116,10 @@ Figure 2.9
 
 ![Artifact survey first page](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20survey%20first%20page.png)
 
+Figure 2.10
+2. On each page, answer all questions before you tap the “Next” button. Tap the back arrow button at the top of the page to see the previous question. (Figure 2.11)
+**Note:** You can save and exit the survey without submitting the artifact to the portfolio at any time, by tapping the “Save to Parking Lot” button.
+
 
 
 
