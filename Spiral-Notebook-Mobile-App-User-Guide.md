@@ -117,12 +117,14 @@ Figure 2.9
 ![Artifact survey first page](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20survey%20first%20page.png)
 
 Figure 2.10
+
 2. On each page, tap the “Next” button to move to the next question. Tap the back arrow button at the top of the page to see the previous question. (Figure 2.11)
 **Note:** You can save and exit the survey without submitting the artifact to the portfolio at any time, by tapping the “Save to Parking Lot” button.
 
 ![Survey navigation](https://github.com/ucla/Spiral-Notebook/blob/main/Survey%20navigation.png)
 
 Figure 2.11
+
 3. When you are ready to submit your artifact to the portfolio tap the “Submit” button. (Figure 2.12)
 
 ![Submit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20artifact.png)
@@ -135,17 +137,20 @@ Figure 2.12
 ![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/Complete%20artifacts%20button.png)
 
 Figure 3.1
+
 2. Select the artifact you want to edit. (Figure 3.2)
 
 ![Parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot.png)
 
 Figure 3.2
+
 3. Tap the “Edit >” button of the uploads and/or responses you want to change. Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 3.3)
 
 ![Edit artifact.](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
 Figure 3.3
+
 4. Tap the back arrow on the upper left corner to go back to the parking lot and edit other artifacts.
 ## Submitting Artifacts from the Parking Lot to Portfolio
 1. On the Home page, tap the “Complete Parking Lot Artifacts” button. (Figure 3.4)
@@ -153,17 +158,20 @@ Figure 3.3
 ![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/Complete%20artifacts%20button.png)
 
 Figure 3.4
+
 2. Select the artifact you want to submit to the portfolio. (Figure 3.5)
 
 ![Parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot.png)
 
 Figure 3.5
+
 3. To add or edit a response to the question tap the “Edit >” button and then save the changes. (Figure 3.6)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
 Figure 3.6
+
 4. Tap the back arrow on the upper left corner and then tap the “Submit to Portfolio” button. (Figure 3.7)
 
 ![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
@@ -178,6 +186,7 @@ Figure 3.7
 ![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/View%20my%20portfolios.png)
 
 Figure 4.1
+
 2. Tap the “Select Portfolio” dropdown list and select a portfolio. (Figure 4.2)
 
 ![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20portfolio.png)
@@ -189,17 +198,20 @@ Figure 4.2
 ![Parking lot indicator](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot%20indicator.png)
 
 Figure 4.3
+
 2. To add or edit a response to the question tap the “Edit >” button and then save the changes. (Figure 4.4)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
 Figure 4.4
+
 3. Tap the back arrow on the upper left corner and then tap the “Submit to Portfolio” button. (Figure 4.5)
 
 ![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
 
 Figure 4.5
+
 ## Editing Submitted Artifacts 
 1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to edit. (Figure 4.6)
 
