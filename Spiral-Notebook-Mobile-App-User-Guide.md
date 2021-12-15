@@ -194,6 +194,19 @@ Figure 4.3
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
+Figure 4.4
+3. Tap the back arrow on the upper left corner and then tap the “Submit to Portfolio” button. (Figure 4.5)
+
+![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
+
+Figure 4.5
+## Editing Submitted Artifacts 
+1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to edit. (Figure 4.6)
+
+
+
+
+
 
 
 
