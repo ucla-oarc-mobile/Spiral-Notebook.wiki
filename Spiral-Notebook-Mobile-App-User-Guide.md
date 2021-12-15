@@ -225,6 +225,7 @@ Figure 4.6
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
 Figure 4.7
+
 3. Tap the back arrow on the upper left corner to edit other uploads/responses.
 **Note:** Scroll down on the page to see more responses.
 
