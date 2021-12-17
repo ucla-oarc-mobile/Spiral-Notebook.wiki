@@ -190,6 +190,10 @@ Figure 4.1
 2. Tap the “Select Portfolio” dropdown list and select a portfolio. (Figure 4.2)
 
 ![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20portfolio.png)
+### Viewing Uploaded Photos/Videos/Documents
+1. Tap the uploaded photo/video/document.
+2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
+3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
 Figure 4.2
 ## Completing Artifacts
