@@ -21,7 +21,7 @@ Figure 1.2
 
 2. Open your email and click the reset password link sent to you. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button. (Figure 1.3)
 
-![Reset password](https://github.com/ucla/Spiral-Notebook/blob/main/Reset%20Password.png)
+![Web Reset Password](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
 
 Figure 1.3
 
