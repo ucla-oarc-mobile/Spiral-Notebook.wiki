@@ -187,7 +187,7 @@ Figure 3.7
 
 **Note:** To view more portfolios, tap the “View My Portfolios” button.
 
-![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/View%20my%20portfolios.png)
+![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/New%20view%20my%20portfolios.PNG)
 
 Figure 4.1
 
