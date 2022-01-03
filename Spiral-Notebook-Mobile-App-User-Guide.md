@@ -228,15 +228,15 @@ Figure 4.5
 
 Figure 4.6
 
-2. Tap the “Edit >” button of the uploads and/or responses you want to change. Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7)
+2. Tap the “Edit >” button of the uploads and/or responses you want to change **Note:** Scroll down on the page to see more responses. Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
 Figure 4.7
 
-3. Tap the back arrow on the upper left corner to edit other uploads/responses.
-**Note:** Scroll down on the page to see more responses.
+3. Tap the back arrow on the upper left corner to edit other artifacts.
+
 
 
 
