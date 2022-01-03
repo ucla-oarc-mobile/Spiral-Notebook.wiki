@@ -9,7 +9,7 @@ The Spiral Notebook application can be installed from the Apple App and Google P
 
 Figure 1.1
 ## Resetting Password
-1. If you forgot your password and are unable to login to your account please go to https://spiralproject.org/ and click the "Login" button. Click the "Forgot your password?" link, enter your email address and then click the "Submit" button. (Figure 1.2)
+1. If you forgot your password and are unable to login to your account please go to https://spiralproject.org/ on your web browser and click the "Login" button. Click the "Forgot your password?" link, enter your email address and then click the "Submit" button. (Figure 1.2)
 
 **Note:** Make sure to enter the email address associated with your Spiral Notebook teacher account.
 
@@ -19,7 +19,7 @@ Figure 1.1
 
 Figure 1.2
 
-2. Open your email and click the reset password link sent to you. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button. (Figure 1.3)
+2. Open your email and click the reset password link sent to you. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button (Figure 1.3). Go back to the mobile app and login using your new password.
 
 ![Web Reset Password](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
 
