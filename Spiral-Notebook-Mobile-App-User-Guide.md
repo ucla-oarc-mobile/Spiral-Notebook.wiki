@@ -138,7 +138,7 @@ Figure 2.12
 ## Editing Artifacts in the Parking Lot
 1. On the Home page, tap the “Complete Parking Lot Artifacts” button. (Figure 3.1)
 
-![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/Complete%20artifacts%20button.png)
+![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Complete%20Parking%20Lot.PNG)
 
 Figure 3.1
 
@@ -159,7 +159,7 @@ Figure 3.3
 ## Submitting Artifacts from the Parking Lot to Portfolio
 1. On the Home page, tap the “Complete Parking Lot Artifacts” button. (Figure 3.4)
 
-![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/Complete%20artifacts%20button.png)
+![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Complete%20Parking%20Lot.PNG)
 
 Figure 3.4
 
@@ -176,7 +176,7 @@ Figure 3.5
 
 Figure 3.6
 
-4. Tap the back arrow on the upper left corner and then tap the “Submit to Portfolio” button. (Figure 3.7)
+4. Tap the “Submit to Portfolio” button. (Figure 3.7)
 
 ![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
 
