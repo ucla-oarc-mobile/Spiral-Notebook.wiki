@@ -215,7 +215,7 @@ Figure 4.3
 
 Figure 4.4
 
-3. Tap the back arrow on the upper left corner and then tap the “Submit to Portfolio” button. (Figure 4.5)
+3. Tap the “Submit to Portfolio” button. (Figure 4.5)
 
 ![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
 
