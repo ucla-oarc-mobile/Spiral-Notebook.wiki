@@ -236,6 +236,13 @@ Figure 4.6
 Figure 4.7
 
 3. Tap the back arrow on the upper left corner to edit other artifacts.
+# Logging Out of the App
+* Go to the Home page and then tap the log out icon on the upper right corner. (Figure 5.0)
+
+![Home Page](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Complete%20Parking%20Lot.PNG)
+
+Figure 5.0
+
 
 
 
