@@ -37,6 +37,73 @@ Figure 2.1
 
 ![My Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/My%20Portfolios.png)
 
+Figure 2.2.1
+
+![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Select%20Portfolio.png)
+
+Figure 2.2.2
+## Exporting My Portfolios
+1. Click the “Export” button inside the selected portfolio’s summary section. (Figure 2.3)
+
+![Export portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Export%20Portfolio.png)
+
+Figure 2.3
+## Editing and Deleting My Portfolios
+1. Click the “Edit” button inside the selected portfolio’s summary section. (Figure 2.4)
+
+![Edit portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Portfolio.png)
+
+Figure 2.4
+2. Make your changes on the form and then click the “Save” button. Click the “Cancel” button if you do not want to save the changes. 
+3. To delete your portfolio, click the Delete Portfolio button. (Figure 2.5)
+
+![Delete portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Portfolio.png)
+
+Figure 2.5
+## Managing Artifacts in My Portfolios
+### Viewing and Comparing Artifacts
+1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific artifacts in the selected portfolio.
+2. To view one artifact, select it from the Artifacts list. (Figure 2.6)
+
+![View one artifact](https://github.com/ucla/Spiral-Notebook/blob/main/View%20One%20Artifact.png)
+
+Figure 2.6
+3. To view two artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
+4. Scroll down on the opened artifacts to view more data.
+5. To view other artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 2.7)
+
+![Compare artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/Compare%20Artifacts.png)
+
+Figure 2.7
+6. To view the attached photo/video/file to the artifact, click its thumbnail and then use the right/left button to view the next/previous photo/video/file. (Figure 2.8)
+
+![View images popup](https://github.com/ucla/Spiral-Notebook/blob/main/View%20Images%20Popup.png)
+
+Figure 2.8
+### Completing Artifacts
+1. Select the incomplete artifact marked with a blue P icon and then click the “Complete Artifact” button. (Figure 2.9)
+
+![Artifact in the parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20in%20the%20Parking%20Lot.png)
+
+Figure 2.9
+2. Fill in the Complete Artifact questionnaire.
+3. To remove the uploaded photo/video/file, click the “X” button on its thumbnail. To upload a new photo/video/file, click the “+” button.
+4. To delete an incomplete artifact, click the “Delete Artifact” button at the top. (Figure 2.10)
+
+![Web complete artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Complete%20Artifact.png)
+
+Figure 2.10
+5. Scroll down to fill in more information and then click the “Submit artifact to portfolio” button. If you do not want to save your changes or are not ready to complete the artifact yet, click the “Cancel” button. (Figure 2.11)
+
+
+
+
+
+
+
+
+
+
 
 
 
