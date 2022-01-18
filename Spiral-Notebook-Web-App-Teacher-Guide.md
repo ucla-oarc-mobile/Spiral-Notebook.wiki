@@ -14,6 +14,7 @@ Figure 1.0
 ![Web forgot password](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password.PNG)
 
 Figure  1.1
+
 3. Open your email and click the reset password link sent to you. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button. (Figure 1.2)
 
 ![Reset password](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
@@ -26,6 +27,7 @@ Figure 1.2
 ![Teacher portfolio dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Portfolio%20Dashboard.png)
 
 Figure 2.0
+
 2. Type in the portfolio name, select the template, grade(s) and subject, and type in the topic.
 3. Click the “Save” button to add the new portfolio. (Figure 2.1)
 
@@ -54,6 +56,7 @@ Figure 2.3
 ![Edit portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Portfolio.png)
 
 Figure 2.4
+
 2. Make your changes on the form and then click the “Save” button. Click the “Cancel” button if you do not want to save the changes. 
 3. To delete your portfolio, click the Delete Portfolio button. (Figure 2.5)
 
@@ -68,6 +71,7 @@ Figure 2.5
 ![View one artifact](https://github.com/ucla/Spiral-Notebook/blob/main/View%20One%20Artifact.png)
 
 Figure 2.6
+
 3. To view two artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
 4. Scroll down on the opened artifacts to view more data.
 5. To view other artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 2.7)
@@ -75,6 +79,7 @@ Figure 2.6
 ![Compare artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/Compare%20Artifacts.png)
 
 Figure 2.7
+
 6. To view the attached photo/video/file to the artifact, click its thumbnail and then use the right/left button to view the next/previous photo/video/file. (Figure 2.8)
 
 ![View images popup](https://github.com/ucla/Spiral-Notebook/blob/main/View%20Images%20Popup.png)
@@ -86,6 +91,7 @@ Figure 2.8
 ![Artifact in the parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20in%20the%20Parking%20Lot.png)
 
 Figure 2.9
+
 2. Fill in the Complete Artifact questionnaire.
 3. To remove the uploaded photo/video/file, click the “X” button on its thumbnail. To upload a new photo/video/file, click the “+” button.
 4. To delete an incomplete artifact, click the “Delete Artifact” button at the top. (Figure 2.10)
@@ -93,7 +99,37 @@ Figure 2.9
 ![Web complete artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Complete%20Artifact.png)
 
 Figure 2.10
+
 5. Scroll down to fill in more information and then click the “Submit artifact to portfolio” button. If you do not want to save your changes or are not ready to complete the artifact yet, click the “Cancel” button. (Figure 2.11)
+
+![Web submit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Submit%20Artifact.png)
+
+Figure 2.11
+### Editing and Deleting Submitted Artifacts
+1. Select the submitted artifact and then scroll down to access its “Edit” button. (Figure 2.12)
+
+![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact.png)
+
+Figure 2.12
+
+2. Make your changes onto the Edit Artifact questionnaire.
+3. To remove the uploaded photo/video/file, click the “X” button on its thumbnail. To upload a new photo/video/file, click the “+” button.
+4. To delete the complete artifact, click the “Delete Artifact” button at the top. (Figure 2.13)
+
+![Edit/delete artifact responses](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%202.png)
+
+Figure 2.13
+
+5. Scroll down to edit more data and then click the “Save” button. If you do not want to save your changes, click the “Cancel” button. (Figure 2.14)
+
+![Save artifact changes](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%203%20.png)
+
+Figure 2.14
+
+
+
+
+
 
 
 
