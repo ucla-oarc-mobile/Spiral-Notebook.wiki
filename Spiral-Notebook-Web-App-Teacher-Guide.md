@@ -152,6 +152,7 @@ Figure 3.1
 ### Viewing and Comparing Shared Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
 2. To view one shared artifact, select it from the Artifacts list. (Figure 3.3)
+
 ![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
 Figure 3.3
@@ -159,11 +160,13 @@ Figure 3.3
 3. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
 4. Scroll down on the opened artifacts to view more data. Use the next and previous arrow buttons next to each of the uploaded photo/video/files to see more.
 5. To view other shared artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 3.4)
+
 ![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
 
 Figure 3.4
 
 6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 3.5)
+
 ![Web Shared Photos](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPhotos.png)
 
 Figure 3.5
