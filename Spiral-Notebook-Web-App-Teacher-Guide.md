@@ -183,11 +183,46 @@ Figure 3.9
 **Editing and Deleting Comments**
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
-Note: You can only edit your own comment and not others.
+
+**Note:** You can only edit your own comment and not others.
+
 2. Make your changes in the text box and then tap the “Save” button to apply the changes or “Cancel” button to ignore them.
 3. Tap the “Delete” button to remove your comment from the shared artifact.
-Note: You can only delete your own comment and not others.
+
+**Note:** You can only delete your own comment and not others.
+
 4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 3.10)
+
+![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
+
+Figure 3.10
+
+**Adding New Reactions**
+
+1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 3.11)
+
+![Web Add Reaction](https://github.com/ucla/Spiral-Notebook/blob/main/WebAddReaction.png)
+
+Figure 3.11
+
+2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
+
+**Editing and Deleting Reactions**
+
+1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
+
+**Note:** You can only edit your own reactions and not others.
+
+2. To delete your reaction, tap the add emoji icon on top of the page and then deselect your current reaction.
+
+**Note:** You can only delete your own reactions and not others.
+
+3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 3.11)
+
+
+
+
+
 
 
 
