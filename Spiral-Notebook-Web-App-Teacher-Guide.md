@@ -125,6 +125,32 @@ Figure 2.13
 ![Save artifact changes](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%203%20.png)
 
 Figure 2.14
+### Sharing Artifacts
+1. Select the submitted artifact and then scroll down to access its “Copy to” button. (Figure 2.15)
+![Web Copy To](https://github.com/ucla/Spiral-Notebook/blob/main/WebCopyTo.png)
+
+Figure 2.15
+2. Select the shared portfolio where you want to copy the artifact to and then click the “Complete copy” button. (Figure 2.16)
+![Web Complete Copy](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompleteCopy.png)
+
+Figure 2.16
+# Managing Shared Portfolios
+## Viewing Shared Portfolios
+1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 3.0) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 3.1)
+![Web Shared Portfolios Dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfoliosDashboard.png)
+
+Figure 3.0
+
+![Web Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
+
+Figure 3.1
+
+
+
+
+
+
+
 
 
 
