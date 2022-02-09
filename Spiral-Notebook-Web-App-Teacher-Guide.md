@@ -131,6 +131,7 @@ Figure 2.14
 ![Web Copy To](https://github.com/ucla/Spiral-Notebook/blob/main/WebCopyTo.png)
 
 Figure 2.15
+
 2. Select the shared portfolio where you want to copy the artifact to and then click the “Complete copy” button. (Figure 2.16)
 ![Web Complete Copy](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompleteCopy.png)
 
