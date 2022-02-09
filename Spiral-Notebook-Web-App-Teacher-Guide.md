@@ -144,6 +144,43 @@ Figure 3.0
 ![Web Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
 
 Figure 3.1
+## Managing Shared Artifacts
+### Viewing and Comparing Shared Artifacts
+1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
+2. To view one shared artifact, select it from the Artifacts list. (Figure 3.3)
+![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
+
+Figure 3.3
+3. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
+4. Scroll down on the opened artifacts to view more data. Use the next and previous arrow buttons next to each of the uploaded photo/video/files to see more.
+5. To view other shared artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 3.4)
+![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
+
+Figure 3.4
+6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 3.5)
+![Web Shared Photos](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPhotos.png)
+
+Figure 3.5
+### Managing Comments and Reactions to Shared Artifacts
+####Adding New Comments
+1. Open a shared artifact where you want to add a comment to. 
+2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
+![Web Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifactComments.png)
+
+Figure 3.9
+3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
+####Editing and Deleting Comments
+1. Tap the “Edit” button of the comment/reply you want to edit or delete. 
+Note: You can only edit your own comment/reply and not others.
+2. Make your changes in the text box and then tap the “Save” button to apply the changes or “Cancel” button to ignore them.
+3. Tap the “Delete Comment” to remove your comment/reply from the shared artifact.
+Note: You can only delete your own comment/reply and not others.
+4. To edit/delete comments/replies on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 to 3. (Figure 3.10)
+
+
+
+
+
 
 
 
