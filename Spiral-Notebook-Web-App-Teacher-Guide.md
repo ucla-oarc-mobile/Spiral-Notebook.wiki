@@ -105,6 +105,7 @@ Figure 2.10
 ![Web submit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Submit%20Artifact.png)
 
 Figure 2.11
+
 ### Editing and Deleting Submitted Artifacts
 1. Select the submitted artifact and then scroll down to access its “Edit” button. (Figure 2.12)
 
@@ -134,6 +135,7 @@ Figure 2.15
 ![Web Complete Copy](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompleteCopy.png)
 
 Figure 2.16
+
 # Managing Shared Portfolios
 ## Viewing Shared Portfolios
 1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 3.0) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 3.1)
@@ -144,6 +146,7 @@ Figure 3.0
 ![Web Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
 
 Figure 3.1
+
 ## Managing Shared Artifacts
 ### Viewing and Comparing Shared Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
@@ -151,23 +154,28 @@ Figure 3.1
 ![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
 Figure 3.3
+
 3. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
 4. Scroll down on the opened artifacts to view more data. Use the next and previous arrow buttons next to each of the uploaded photo/video/files to see more.
 5. To view other shared artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 3.4)
 ![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
 
 Figure 3.4
+
 6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 3.5)
 ![Web Shared Photos](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPhotos.png)
 
 Figure 3.5
+
 ### Managing Comments and Reactions to Shared Artifacts
 **Adding New Comments**
+
 1. Open a shared artifact where you want to add a comment to. 
 2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
 ![Web Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifactComments.png)
 
 Figure 3.9
+
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 **Editing and Deleting Comments**
 1. Tap the “Edit” button of the comment you want to edit or delete. 
