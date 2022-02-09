@@ -162,20 +162,21 @@ Figure 3.4
 
 Figure 3.5
 ### Managing Comments and Reactions to Shared Artifacts
-####Adding New Comments
+**Adding New Comments**
 1. Open a shared artifact where you want to add a comment to. 
 2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
 ![Web Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifactComments.png)
 
 Figure 3.9
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
-####Editing and Deleting Comments
-1. Tap the “Edit” button of the comment/reply you want to edit or delete. 
-Note: You can only edit your own comment/reply and not others.
+**Editing and Deleting Comments**
+1. Tap the “Edit” button of the comment you want to edit or delete. 
+Note: You can only edit your own comment and not others.
 2. Make your changes in the text box and then tap the “Save” button to apply the changes or “Cancel” button to ignore them.
-3. Tap the “Delete Comment” to remove your comment/reply from the shared artifact.
-Note: You can only delete your own comment/reply and not others.
-4. To edit/delete comments/replies on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 to 3. (Figure 3.10)
+3. Tap the “Delete” button to remove your comment from the shared artifact.
+Note: You can only delete your own comment and not others.
+4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 3.10)
+
 
 
 
