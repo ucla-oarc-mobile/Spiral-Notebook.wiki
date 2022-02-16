@@ -216,7 +216,7 @@ Figure 3.11
 
 **Note:** You can only edit your own reactions and not others.
 
-2. To delete your reaction, tap the add emoji icon on top of the page and then deselect your current reaction.
+2. To delete your reaction, tap the added emoji icon on top of the page.
 
 **Note:** You can only delete your own reactions and not others.
 
