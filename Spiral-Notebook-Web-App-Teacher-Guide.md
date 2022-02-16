@@ -216,11 +216,51 @@ Figure 3.11
 
 **Note:** You can only edit your own reactions and not others.
 
-2. To delete your reaction, tap the added emoji icon on top of the page.
+2. To delete your reaction, tap the added emoji icon on top of the artifact.
 
 **Note:** You can only delete your own reactions and not others.
 
 3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 3.11)
+# Managing Invitations to Join Shared Portfolios
+## Viewing Shared Portfolio Invitations and Artifacts
+1. On the Portfolio Dashboard page, scroll down to view the Invitations to Join Shared Portfolios list. 
+2. Select an invitation. (Figure 4.0)
+
+![Web Invitations Table](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Invitations%20Table.png)
+
+Figure 4.0
+
+3. More information about the shared portfolio appears in the Summary section.
+4. To view one shared artifact, select it from the Artifacts list. (Figure 4.1) 
+
+![Invitation Details Page](https://github.com/ucla/Spiral-Notebook/blob/main/Invitation%20Details%20Page.png)
+
+Figure 4.1
+
+5. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list. (Figure 4.2)
+
+![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
+
+Figure 4.2
+
+## Accepting Invitations
+1. To join a shared portfolio, click the “Accept invitation” button. (Figure 4.3)
+
+![Accept Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Accept%20Invitation.png)
+
+Figure 4.3
+
+## Declining Invitations
+1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 4.4)
+
+![Delete Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Invitation.png)
+
+Figure 4.4
+
+
+
+
+
 
 
 
