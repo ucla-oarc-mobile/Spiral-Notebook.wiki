@@ -34,7 +34,7 @@ Figure 2.0
 ![Add New Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Portfolio.png)
 
 Figure 2.1
-## 2.3 Viewing My Portfolios 
+## 2.2 Viewing My Portfolios 
 1. On the Portfolio Dashboard, select a portfolio under My Portfolios (Figure 2.2.1) or from the “Select Portfolio” dropdown list on My Portfolios page (Figure 2.2.2)
 
 ![My Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/My%20Portfolios.png)
@@ -44,13 +44,13 @@ Figure 2.2.1
 ![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Select%20Portfolio.png)
 
 Figure 2.2.2
-## 2.4 Exporting My Portfolios
+## 2.3 Exporting My Portfolios
 1. Click the “Export” button inside the selected portfolio’s summary section. (Figure 2.3)
 
 ![Export portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Export%20Portfolio.png)
 
 Figure 2.3
-## 2.5 Editing and Deleting My Portfolios
+## 2.4 Editing and Deleting My Portfolios
 1. Click the “Edit” button inside the selected portfolio’s summary section. (Figure 2.4)
 
 ![Edit portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Portfolio.png)
@@ -63,8 +63,8 @@ Figure 2.4
 ![Delete portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Portfolio.png)
 
 Figure 2.5
-## 2.6 Managing Artifacts in My Portfolios
-### 2.6.1 Viewing and Comparing Artifacts
+## 2.5 Managing Artifacts in My Portfolios
+### 2.5.1 Viewing and Comparing Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific artifacts in the selected portfolio.
 2. To view one artifact, select it from the Artifacts list. (Figure 2.6)
 
@@ -85,7 +85,7 @@ Figure 2.7
 ![View images popup](https://github.com/ucla/Spiral-Notebook/blob/main/View%20Images%20Popup.png)
 
 Figure 2.8
-### 2.6.2 Completing Artifacts
+### 2.5.2 Completing Artifacts
 1. Select the incomplete artifact marked with a blue P icon and then click the “Complete Artifact” button. (Figure 2.9)
 
 ![Artifact in the parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20in%20the%20Parking%20Lot.png)
@@ -106,7 +106,7 @@ Figure 2.10
 
 Figure 2.11
 
-### 2.6.3 Editing and Deleting Submitted Artifacts
+### 2.5.3 Editing and Deleting Submitted Artifacts
 1. Select the submitted artifact and then scroll down to access its “Edit” button. (Figure 2.12)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact.png)
@@ -126,7 +126,7 @@ Figure 2.13
 ![Save artifact changes](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%203%20.png)
 
 Figure 2.14
-### 2.6.4 Sharing Artifacts
+### 2.5.4 Sharing Artifacts
 1. Select the submitted artifact and then scroll down to access its “Copy to” button. (Figure 2.15)
 ![Web Copy To](https://github.com/ucla/Spiral-Notebook/blob/main/WebCopyTo.png)
 
