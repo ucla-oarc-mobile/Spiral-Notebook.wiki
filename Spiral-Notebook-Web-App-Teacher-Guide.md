@@ -1,12 +1,12 @@
-# Getting Started
-## Logging in to the Spiral Notebook Web App
+# 1. Getting Started
+## 1.2 Logging in to the Spiral Notebook Web App
 1. Open your web browser on your PC/Laptop and then go to https://spiralproject.org/.
 2. Please log in using your email and password credentials. (Figure 1.0)
 
 ![Web login page](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Login%20Page.png)
 
 Figure 1.0
-## Resetting Password
+## 1.3 Resetting Password
 1. If you forget your password and are unable to login to your account please click “Forgot Password?” link on Login page (Figure 1.0).
 2. Enter your email address and then tap the “Submit” button. (Figure 1.1)
 **Note:** Make sure to enter the email address associated with your Spiral Notebook account.
@@ -20,8 +20,8 @@ Figure  1.1
 ![Reset password](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
 
 Figure 1.2
-# Managing My Portfolios
-## Adding New Portfolios
+# 2. Managing My Portfolios
+## 2.1 Adding New Portfolios
 1. On the Portfolio Dashboard page, click the “+ Add Portfolio” button. (Figure 2.0)
 
 ![Teacher portfolio dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Portfolio%20Dashboard.png)
@@ -34,7 +34,7 @@ Figure 2.0
 ![Add New Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Portfolio.png)
 
 Figure 2.1
-## Viewing My Portfolios 
+## 2.3 Viewing My Portfolios 
 1. On the Portfolio Dashboard, select a portfolio under My Portfolios (Figure 2.2.1) or from the “Select Portfolio” dropdown list on My Portfolios page (Figure 2.2.2)
 
 ![My Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/My%20Portfolios.png)
@@ -44,13 +44,13 @@ Figure 2.2.1
 ![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Select%20Portfolio.png)
 
 Figure 2.2.2
-## Exporting My Portfolios
+## 2.4 Exporting My Portfolios
 1. Click the “Export” button inside the selected portfolio’s summary section. (Figure 2.3)
 
 ![Export portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Export%20Portfolio.png)
 
 Figure 2.3
-## Editing and Deleting My Portfolios
+## 2.5 Editing and Deleting My Portfolios
 1. Click the “Edit” button inside the selected portfolio’s summary section. (Figure 2.4)
 
 ![Edit portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Portfolio.png)
@@ -63,8 +63,8 @@ Figure 2.4
 ![Delete portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Portfolio.png)
 
 Figure 2.5
-## Managing Artifacts in My Portfolios
-### Viewing and Comparing Artifacts
+## 2.6 Managing Artifacts in My Portfolios
+### 2.6.1 Viewing and Comparing Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific artifacts in the selected portfolio.
 2. To view one artifact, select it from the Artifacts list. (Figure 2.6)
 
@@ -85,7 +85,7 @@ Figure 2.7
 ![View images popup](https://github.com/ucla/Spiral-Notebook/blob/main/View%20Images%20Popup.png)
 
 Figure 2.8
-### Completing Artifacts
+### 2.6.2 Completing Artifacts
 1. Select the incomplete artifact marked with a blue P icon and then click the “Complete Artifact” button. (Figure 2.9)
 
 ![Artifact in the parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20in%20the%20Parking%20Lot.png)
@@ -106,7 +106,7 @@ Figure 2.10
 
 Figure 2.11
 
-### Editing and Deleting Submitted Artifacts
+### 2.6.3 Editing and Deleting Submitted Artifacts
 1. Select the submitted artifact and then scroll down to access its “Edit” button. (Figure 2.12)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact.png)
@@ -126,7 +126,7 @@ Figure 2.13
 ![Save artifact changes](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%203%20.png)
 
 Figure 2.14
-### Sharing Artifacts
+### 2.6.4 Sharing Artifacts
 1. Select the submitted artifact and then scroll down to access its “Copy to” button. (Figure 2.15)
 ![Web Copy To](https://github.com/ucla/Spiral-Notebook/blob/main/WebCopyTo.png)
 
@@ -137,8 +137,8 @@ Figure 2.15
 
 Figure 2.16
 
-# Managing Shared Portfolios
-## Viewing Shared Portfolios
+# 3. Managing Shared Portfolios
+## 3.1 Viewing Shared Portfolios
 1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 3.0) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 3.1)
 ![Web Shared Portfolios Dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfoliosDashboard.png)
 
@@ -148,8 +148,8 @@ Figure 3.0
 
 Figure 3.1
 
-## Managing Shared Artifacts
-### Viewing and Comparing Shared Artifacts
+## 3.2 Managing Shared Artifacts
+### 3.2.1 Viewing and Comparing Shared Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
 2. To view one shared artifact, select it from the Artifacts list. (Figure 3.3)
 
@@ -171,9 +171,9 @@ Figure 3.4
 
 Figure 3.5
 
-### Managing Comments and Reactions to Shared Artifacts
+### 3.2.3 Managing Comments and Reactions to Shared Artifacts
 
-**Adding New Comments**
+**3.2.3.1 Adding New Comments**
 
 1. Open a shared artifact where you want to add a comment to. 
 2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
@@ -183,7 +183,7 @@ Figure 3.9
 
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 
-**Editing and Deleting Comments**
+**3.2.3.2 Editing and Deleting Comments**
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
 
@@ -200,7 +200,7 @@ Figure 3.9
 
 Figure 3.10
 
-**Adding New Reactions**
+**3.2.3.3 Adding New Reactions**
 
 1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 3.11)
 
@@ -210,7 +210,7 @@ Figure 3.11
 
 2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
 
-**Editing and Deleting Reactions**
+**3.2.3.4 Editing and Deleting Reactions**
 
 1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
 
@@ -221,8 +221,8 @@ Figure 3.11
 **Note:** You can only delete your own reactions and not others.
 
 3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 3.11)
-# Managing Invitations to Join Shared Portfolios
-## Viewing Shared Portfolio Invitations and Artifacts
+# 4. Managing Invitations to Join Shared Portfolios
+## 4.1 Viewing Shared Portfolio Invitations and Artifacts
 1. On the Portfolio Dashboard page, scroll down to view the Invitations to Join Shared Portfolios list. 
 2. Select an invitation. (Figure 4.0)
 
@@ -243,14 +243,14 @@ Figure 4.1
 
 Figure 4.2
 
-## Accepting Invitations
+## 4.2 Accepting Invitations
 1. To join a shared portfolio, click the “Accept invitation” button. (Figure 4.3)
 
 ![Accept Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Accept%20Invitation.png)
 
 Figure 4.3
 
-## Declining Invitations
+## 4.3 Declining Invitations
 1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 4.4)
 
 ![Delete Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Invitation.png)
