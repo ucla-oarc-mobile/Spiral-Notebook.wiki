@@ -1,12 +1,12 @@
 # 1. Getting Started
-## 1.2 Logging in to the Spiral Notebook Web App
+## 1.1 Logging in to the Spiral Notebook Web App
 1. Open your web browser on your PC/Laptop and then go to https://spiralproject.org/.
 2. Please log in using your email and password credentials. (Figure 1.0)
 
 ![Web login page](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Login%20Page.png)
 
 Figure 1.0
-## 1.3 Resetting Password
+## 1.2 Resetting Password
 1. If you forget your password and are unable to login to your account please click “Forgot Password?” link on Login page (Figure 1.0).
 2. Enter your email address and then tap the “Submit” button. (Figure 1.1)
 **Note:** Make sure to enter the email address associated with your Spiral Notebook account.
