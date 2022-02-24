@@ -85,9 +85,9 @@ Figure 2.5
 **Note:** If you did not allow access to the microphone from the app, you would need to go to the phone’s Settings > Spiral Notebook and turn on the “Microphone”.
 * Record a video and then tap “Use Video”
 * Repeat the steps above to capture another video.
-## Deleting Photos/Videos
+## 2.3 Deleting Photos/Videos
 * Tap the photo/video and swipe to the left to remove the uploaded photo/video.
-## 2.3 Adding Files
+## 2.4 Adding Files
 * Go to the Home page, select a Portfolio and then tap the “Add File” button. (Figure 2.6)
 
 ![Add File](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20File.png)
@@ -112,9 +112,9 @@ Figure 2.8
 ![Multi file selection](https://github.com/ucla/Spiral-Notebook/blob/main/Multi%20file%20selection.png)
 
 Figure 2.9
-## 2.4 Deleting Files
+## 2.5 Deleting Files
 * Tap the file and swipe to the left to remove the uploaded file.
-## 2.5 Answering the Artifact Survey
+## 2.6 Answering the Artifact Survey
 1. On the first page of the survey, answer all questions. Select the “Save to Parking Lot” button if you want to save and exit the survey without submitting the artifact to the portfolio. Select the “Next” button to complete the next set of questions. (Figure 2.10)
 
 ![Artifact survey first page](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20survey%20first%20page.png)
