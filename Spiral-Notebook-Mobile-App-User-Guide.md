@@ -186,12 +186,13 @@ Figure 3.7
 1. Select a portfolio from the My Portfolios list on the Home page or tap the “View My Portfolios” button to see more and select from the dropdown list.  (Figure 4.1)
 
 ![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/New%20view%20my%20portfolios.PNG)
+![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20portfolio.png)
 
 Figure 4.1
 
-2. Tap the “Select Portfolio” dropdown list and select a portfolio. (Figure 4.2)
+2. Tap a personal artifact to open. (Figure 4.2)
 
-![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20portfolio.png)
+![Personal Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/Personal%20Artifacts.png)
 
 Figure 4.2
 
