@@ -182,10 +182,8 @@ Figure 3.6
 
 Figure 3.7
 # 4. Managing My Portfolio
-## 4.1 Viewing My Portfolios
-1. Select a portfolio from the My Portfolios list on the Home page. (Figure 4.1)
-
-**Note:** To view more portfolios, tap the “View My Portfolios” button.
+## 4.1 Viewing My Portfolios and Personal Artifacts
+1. Select a portfolio from the My Portfolios list on the Home page or tap the “View My Portfolios” button to see more and select from the dropdown list.  (Figure 4.1)
 
 ![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/New%20view%20my%20portfolios.PNG)
 
@@ -196,8 +194,17 @@ Figure 4.1
 ![Select portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Select%20portfolio.png)
 
 Figure 4.2
-### 4.1.1 Viewing Uploaded Photos/Videos/Documents
-1. Tap the uploaded photo/video/document.
+
+### 4.1.1 Viewing Uploaded Photos/Videos/Documents of the Artifact
+1. Tap the uploaded photo/video/document of the artifact. (Figure 4.2.1)
+
+**Note:** You might need to install another app (MS Office, PDF Viewer etc.) to view the uploaded document.
+
+![Personal Artifact Photo and Video](https://github.com/ucla/Spiral-Notebook/blob/main/PersonalArtifactPhotoVideo.png)
+![Personal Artifact Document](https://github.com/ucla/Spiral-Notebook/blob/main/PersonalArtifactDocument.png)
+
+Figure 4.2.1
+
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
@@ -236,6 +243,10 @@ Figure 4.6
 Figure 4.7
 
 3. Tap the back arrow on the upper left corner to edit other artifacts.
+
+
+
+
 # 5. Logging Out of the App
 * Go to the Home page and then tap the log out icon on the upper right corner. (Figure 5.0)
 
