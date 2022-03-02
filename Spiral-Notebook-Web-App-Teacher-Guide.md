@@ -148,8 +148,15 @@ Figure 3.0
 
 Figure 3.1
 
-## 3.2 Managing Shared Artifacts
-### 3.2.1 Viewing and Comparing Shared Artifacts
+## 3.2 Leaving Shared Portfolios
+1. Select a shared portfolio and then click the “Leave” button located in its Summary section. (Figure 3.2)
+
+![Leave Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/LeaveSharedPortfolio.png)
+
+Figure 3.2
+
+## 3.3 Managing Shared Artifacts
+### 3.3.1 Viewing and Comparing Shared Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
 2. To view one shared artifact, select it from the Artifacts list. (Figure 3.3)
 
@@ -171,9 +178,9 @@ Figure 3.4
 
 Figure 3.5
 
-### 3.2.3 Managing Comments and Reactions to Shared Artifacts
+### 3.3.3 Managing Comments and Reactions to Shared Artifacts
 
-**3.2.3.1 Adding New Comments**
+**3.3.3.1 Adding New Comments**
 
 1. Open a shared artifact where you want to add a comment to. 
 2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
@@ -183,7 +190,7 @@ Figure 3.9
 
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 
-**3.2.3.2 Editing and Deleting Comments**
+**3.3.3.2 Editing and Deleting Comments**
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
 
@@ -200,7 +207,7 @@ Figure 3.9
 
 Figure 3.10
 
-**3.2.3.3 Adding New Reactions**
+**3.3.3.3 Adding New Reactions**
 
 1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 3.11)
 
@@ -210,7 +217,7 @@ Figure 3.11
 
 2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
 
-**3.2.3.4 Editing and Deleting Reactions**
+**3.3.3.4 Editing and Deleting Reactions**
 
 1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
 
