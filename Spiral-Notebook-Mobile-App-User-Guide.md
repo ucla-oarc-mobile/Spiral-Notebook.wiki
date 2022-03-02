@@ -296,6 +296,7 @@ Figure 5.2
 ![Shared Portfolios List](https://github.com/ucla/Spiral-Notebook/blob/main/SharedPortfoliosList.png)
 
 Figure 6.0
+
 2. Select a shared artifact to open. (Figure 6.1)
 
 ![Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifacts.png)
@@ -304,6 +305,7 @@ Figure 6.1
 
 ### 5.1.1 Viewing Uploaded Photos/Videos/Documents of the Shared Artifact
 1. Tap the uploaded photo/video/document of the artifact. (Figure 6.1.1)
+
 **Note:** You might need to install another app (MS Office, PDF Viewer etc.) to view the uploaded document.
 
 ![Shared Artifact Photo and Video](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifactPhotoVideo.png)
@@ -315,18 +317,22 @@ Figure 6.1.1
 3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download, tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
 ## 5.2 Editing Shared Artifacts
+
 1. After selecting a shared portfolio, tap the shared artifact you want to edit. (Figure 6.2)
 
 ![Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifacts.png)
 
 Figure 6.2
+
 2. Tap the “Edit >” button of the uploads or responses you want to change. (Figure 6.3)
+
 **Note:** Scroll down on the page to see more responses. 
 
 ![Edit Shared Artifact Uploads](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactUploads.png)
 ![Edit Shared Artifact Responses](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactResponses.png)
 
 Figure 6.3
+
 3. Make the necessary changes to the uploads and/or responses and then tap the “Save” button to apply the changes or “Cancel” button to ignore it. (Figure 6.4)
 
 ![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/SaveSharedArtifactChanges.png)
@@ -336,7 +342,9 @@ Figure 6.4
 4. Repeat steps 2 and 3 to edit other uploads/responses. Tap the “Save” button after making all changes.
 
 ## 5.3 Managing Comments and Reactions
+
 ### 5.3.1 Viewing Comments and Reactions
+
 1. After selecting a shared portfolio, tap the artifact to open and then tap the “Comments” button  (Figure 6.5)
 
 ![Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifactDetails.png)
@@ -348,6 +356,7 @@ Figure 6.5
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
 Figure 6.6
+
 ### 5.3.2 Adding Comments and Replies
 1. Open a shared artifact where you want to add a comment and/or reaction to.
 2. Tap the “Comments” button. 
@@ -365,23 +374,29 @@ Figure 6.7
 Figure 6.8
 
 ### 5.3.3 Editing and Deleting Comments
+
 1. Tap the “Edit” button of the comment you want to edit or delete. (Figure 6.9)
+
 **Note:** You can only edit your own comments and not others.
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
 Figure 6.9
+
 2. Make your changes in the text box and then tap the “Save” button to apply the changes or “Cancel” button to ignore them.
 3. Tap the “Delete Comment” to remove your comment from the shared artifact.
+
 **Note:** You can only delete your own comments and not others.
 4. Tap the back arrow button to edit/delete comments on other shared artifacts. 
 
 ### 5.3.4 Adding Reactions
+
 1. Open a shared artifact where you want to add a reaction and then tap the “Comments” button. (Figure 7.0)
 
 ![Comments](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifactDetails.png)
 
 Figure 7.0
+
 2. Tap the reaction emoji to add (a count will increase which indicates the adding of the reaction to the shared artifact).
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
@@ -391,13 +406,19 @@ Figure 7.1
 3. Tap the back arrow button to add reaction to other shared artifacts. 
 
 ### 5.3.5 Editing and Deleting Reactions
+
 1. To edit your reaction, tap the current and then tap a different reaction emoji.
+
 **Note:** You can only edit your own reactions and not others.
+
 2. To delete your reaction, tap current reaction emoji and the count next to it will decrease indicating its removal from the shared artifact.
+
 **Note:** You can only delete your own reactions and not others.
+
 3. Tap the back arrow button to edit/delete your reaction from other shared artifacts.
 
 # 6. Sending App Feedback
+
 * Help us make this app better. If you have any feedback or issues please submit a bug report by going to the Home page and tapping the “Give Feedback” link or icon located at the bottom. Fill in the SPIRAL App Feedback Form and then tap the “Submit” button (Figure 7.2)
 
 ![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/GiveFeedback.png)
@@ -406,6 +427,7 @@ Figure 7.1
 Figure 7.2
 
 # 7. Logging Out of the App
+
 * Go to the Home page and then tap the log out icon on the upper right corner. (Figure 7.3)
 
 ![Log Out](https://github.com/ucla/Spiral-Notebook/blob/main/Logout.png)
