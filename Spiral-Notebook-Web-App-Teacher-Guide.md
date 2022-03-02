@@ -178,6 +178,29 @@ Figure 3.4
 
 Figure 3.5
 
+### 3.3.2 Editing and Deleting Shared Artifacts
+
+1. Select the shared artifact and then scroll down to access its “Edit” button. (Figure 3.6)
+
+![Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
+
+Figure 3.6
+
+2. Make your changes onto the Edit Shared Artifact questionnaire.
+3. To delete the shared artifact, click the “Delete Artifact” button at the top. (Figure 3.7)
+
+**Note:** You can edit and delete other teacher’s shared artifacts, so please be careful before proceeding with the action.
+
+![Edit Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%202.png)
+
+Figure 3.7
+
+4. Scroll down to edit more data and then click the “Save” button. If you do not want to save your changes, click the “Cancel” button. (Figure 3.8)
+
+![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/WebSaveSharedArtifactChanges.png)
+
+Figure 3.8
+
 ### 3.3.3 Managing Comments and Reactions to Shared Artifacts
 
 **3.3.3.1 Adding New Comments**
