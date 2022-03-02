@@ -257,6 +257,27 @@ Figure 4.3
 
 Figure 4.4
 
+# 5. Sending Web App Feedback
+
+* Help us make this app better. If you have any feedback or issues please submit a bug report by clicking the “Give Feedback” button at the bottom of any page (Figure 5.0). Fill in the SPIRAL App Feedback Form and then click the “Submit” button (Figure 5.1)
+
+![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/WebGiveFeedback.png)
+
+Figure 5.0
+
+![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/WebFeedbackForm.png)
+
+Figure 5.1
+
+# 6. Logging Out of the Web App
+
+* Click your name on the upper right corner of the page and then click “Log Out”. (Figure 6.0)
+
+![Log Out](https://github.com/ucla/Spiral-Notebook/blob/main/WebLogout.png)
+
+Figure 6.0
+
+
 
 
 
