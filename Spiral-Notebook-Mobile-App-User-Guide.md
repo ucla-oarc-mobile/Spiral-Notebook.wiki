@@ -26,7 +26,7 @@ Figure C
 ![Login page](https://github.com/ucla/Spiral-Notebook/blob/main/login.PNG)
 
 Figure 1.1
-## 1.3 Resetting Password
+## 1.4 Resetting Password
 1. If you forgot your password and are unable to login to your account please go to https://spiralproject.org/ on your web browser and click the "Login" button. Click the "Forgot your password?" link, enter your email address and then click the "Submit" button. (Figure 1.2)
 
 **Note:** Make sure to enter the email address associated with your Spiral Notebook teacher account.
