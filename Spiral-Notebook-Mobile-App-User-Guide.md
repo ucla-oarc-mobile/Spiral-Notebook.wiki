@@ -6,27 +6,40 @@ The Spiral Notebook application can be installed from the Apple App and Google P
 
 Figure A
 
-## 1.2 Setting up your Login Credentials
-1. You will receive an invitation email to set up your Spiral account. Use the link in the email to access the Spiral system (Figure B), then click the “reset password” link on the site.
+## 1.2 Installing and Setting Up the Google Drive App
+1. Go to the Apple App Store or Google Play Store and install the Google Drive mobile app. (Figure B)
 
-![New Account Email](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Account%20Email.png)
+![Google Drive from the App/Play Store](https://github.com/ucla/Spiral-Notebook/blob/main/GoogleDriveStore.PNG)
 
 Figure B
 
-2. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button. (Figure C)
+2. Open the Google Drive mobile app and log in using your Google account. (Figure C)
 
-![Reset Password Form](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
+![Google Drive Sign In](https://github.com/ucla/Spiral-Notebook/blob/main/GoogleDriveSignIN.PNG)
 
 Figure C
 
-## 1.3 Launching the Spiral Notebook Mobile App
+## 1.3 Setting up your Login Credentials
+1. You will receive an invitation email to set up your Spiral account. Use the link in the email to access the Spiral system (Figure D), then click the “reset password” link on the site.
+
+![New Account Email](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Account%20Email.png)
+
+Figure D
+
+2. Enter your new password and re-enter it in the “Confirm New Password” box. Tap the “Submit” button. (Figure E)
+
+![Reset Password Form](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password%202.PNG)
+
+Figure E
+
+## 1.4 Launching the Spiral Notebook Mobile App
 1. To open the app tap on the Spiral Notebook app icon on your mobile device home screen.
 2. Please log in using your email and password credentials. (Figure 1.1)
 
 ![Login page](https://github.com/ucla/Spiral-Notebook/blob/main/login.PNG)
 
 Figure 1.1
-## 1.4 Resetting Password
+## 1.5 Resetting Password
 1. If you forgot your password and are unable to login to your account please go to https://spiralproject.org/ on your web browser and click the "Login" button. Click the "Forgot your password?" link, enter your email address and then click the "Submit" button. (Figure 1.2)
 
 **Note:** Make sure to enter the email address associated with your Spiral Notebook teacher account.
@@ -116,12 +129,19 @@ Figure 2.6
 ![Choose document](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Choose%20document.png)
 
 Figure 2.7
-* Tap “Browse” to select “Google Drive”. (Figure 2.8)
+* On iOS, tap “Browse” and then select “Google Drive”. (Figure 2.8.1)
 
 ![Browse file location](https://github.com/ucla/Spiral-Notebook/blob/main/Browse%20file%20location.png)
 ![Google Drive](https://github.com/ucla/Spiral-Notebook/blob/main/Google%20Drive.png)
 
-Figure 2.8
+Figure 2.8.1
+* On Android, tap the hamburger icon then select Drive. (Figure 2.8.2)
+
+![Android Files](https://github.com/ucla/Spiral-Notebook/blob/main/AndroidFiles.png)
+![Android File Sources](https://github.com/ucla/Spiral-Notebook/blob/main/AndroidFileSourcesList.png)
+
+Figure 2.8.2
+
 * Tap the file you want to add. 
 * To select multiple files on iOS devices, tap “...” and then tap “Select”. Tap the files you want to add and then tap “Open”. For Android devices, simply tap and hold the first file until you see a checkmark then tap the remaining files to add. Tap “Select”. (Figure 2.9)
 
