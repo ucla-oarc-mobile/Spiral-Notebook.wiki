@@ -6,6 +6,32 @@ The Spiral Notebook application can be installed from the Apple App and Google P
 
 Figure A
 
+### 1.1.1 Setting Spiral Notebook Mobile App to Auto Update
+After installing the Spiral Notebook mobile app it is essential to set it to auto-update on your mobile device so it will always have the latest version and issue/bug fixes. 
+
+#### 1.1.1.1 iOS Mobile Device
+* Go to the mobile device’s Settings > App Store then make sure that the “App Updates” toggle under “Automatic Downloads” is switched on. (Figure A.1)
+
+![iOS Phone Settings](https://github.com/ucla/Spiral-Notebook/blob/main/iOS%20Phone%20Settings.PNG)
+![iOS App Store Settings](https://github.com/ucla/Spiral-Notebook/blob/main/iOS%20App%20Store%20Settings.PNG)
+
+Figure A.1
+
+#### 1.1.1.2 Android Mobile Device
+* Open the “Play Store” app then tap the profile icon on the upper right corner to go to “Settings”.
+
+![Google Play Store Profile](https://github.com/ucla/Spiral-Notebook/blob/main/Google%20Play%20Store%20Profile.png)
+![Google Play Store Settings](https://github.com/ucla/Spiral-Notebook/blob/main/Google%20Play%20Store%20Settings.png)
+
+Figure A.2
+
+* Go to “Network Preferences” > “Auto-update apps” and make sure to either select “Over any network” or “Over Wi-Fi only”. (Figure A.3)
+
+![Google Play Store Network Preferences](https://github.com/ucla/Spiral-Notebook/blob/main/Google%20Play%20Store%20Network%20Preferences%20Settings.png)
+![Google Play Store Auto-Update App](https://github.com/ucla/Spiral-Notebook/blob/main/Google%20Play%20Store%20Auto-update%20Apps.png)
+
+Figure A.3
+
 ## 1.2 Installing and Setting Up the Google Drive App
 1. Go to the Apple App Store or Google Play Store and install the Google Drive mobile app. (Figure B)
 
