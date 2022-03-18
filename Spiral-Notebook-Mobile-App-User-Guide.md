@@ -82,15 +82,30 @@ Figure 1.2
 
 Figure 1.3
 
-# 2. Adding Artifact
-## 2.1 Adding Photos 
+# 2. Syncing Mobile Device to the Web and Server Changes
+* On the Home page there is a note on top that informs you when your mobile device was last synced with the changes made on the web app and/or on the server (Figure 1.4). The changes you made on your mobile device do not require manual syncing, only the changes made on the web app and/or on other mobile devices by you and/or others (for shared portfolios and shared artifacts) do.  To sync your mobile device simply do a pull-down refresh on the Home page.  
+
+![Home Page](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
+
+Figure 1.4
+
+# 3. Sending App Feedback
+* Help us make this app better. If you have any feedback or issues please submit a bug report by going to the Home page and tapping the “Give Feedback” link or icon located at the bottom. Fill in the SPIRAL App Feedback Form and then tap the “Submit” button (Figure 1.5)
+
+![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/GiveFeedback.png)
+![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/FeedbackForm.png)
+
+(Figure 1.5)
+
+# 4. Adding Artifact
+## 4.1 Adding Photos 
 * Go to the Home page, select a Portfolio and then tap the “Add Photo/Video” button. (Figure 2.0)
 
 ![Add photo/video button](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Photo%20Video.png)
 
 Figure 2.0
 
-### 2.1.1 Photos from Gallery
+### 4.1.1 Photos from Gallery
 * To add photos from the phone, tap the “Choose Photo(s)” button. (Figure 2.1)
 
 ![Choose Photo Video page](https://github.com/ucla/Spiral-Notebook/blob/main/Choose%20Photo%20Video%20Page.PNG)
@@ -119,8 +134,8 @@ Figure 2.3
 
 * Take a photo and then tap “Use Photo”
 * Repeat the steps above to capture another photo.
-## 2.2 Adding Videos
-### 2.2.1 Videos from Gallery
+## 4.2 Adding Videos
+### 4.2.1 Videos from Gallery
 * To add videos from the phone, tap the “Choose Video(s)” button. (Figure 2.4)
 
 ![Choose Photo Video page](https://github.com/ucla/Spiral-Notebook/blob/main/Choose%20Photo%20Video%20Page.PNG)
@@ -131,7 +146,7 @@ Figure 2.4
 **Note:** If you did not allow access to videos from the app, you would need to go to the phone’s Settings > Spiral Notebook > Photos and select “All Photos”.
 * Tap “Choose”.
 * Repeat the steps above to add more videos.
-### 2.2.2 Capture Live Videos
+### 4.2.2 Capture Live Videos
 * To capture a live video, tap the “Capture Video” button. (Figure 2.5)
 
 ![Choose Photo Video page](https://github.com/ucla/Spiral-Notebook/blob/main/Choose%20Photo%20Video%20Page.PNG)
@@ -142,9 +157,9 @@ Figure 2.5
 **Note:** If you did not allow access to the microphone from the app, you would need to go to the phone’s Settings > Spiral Notebook and turn on the “Microphone”.
 * Record a video and then tap “Use Video”
 * Repeat the steps above to capture another video.
-## 2.3 Deleting Photos/Videos
+## 4.3 Deleting Photos/Videos
 * Tap the photo/video and swipe to the left to remove the uploaded photo/video.
-## 2.4 Adding Files
+## 4.4 Adding Files
 * Go to the Home page, select a Portfolio and then tap the “Add File” button. (Figure 2.6)
 
 ![Add File](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20File.png)
@@ -176,9 +191,9 @@ Figure 2.8.2
 ![Multi file selection](https://github.com/ucla/Spiral-Notebook/blob/main/Multi%20file%20selection.png)
 
 Figure 2.9
-## 2.5 Deleting Files
+## 4.5 Deleting Files
 * Tap the file and swipe to the left to remove the uploaded file.
-## 2.6 Answering the Artifact Survey
+## 4.6 Answering the Artifact Survey
 1. On the first page of the survey, answer all questions. Select the “Save to Parking Lot” button if you want to save and exit the survey without submitting the artifact to the portfolio. Select the “Next” button to complete the next set of questions. (Figure 2.10)
 
 ![Artifact survey first page](https://github.com/ucla/Spiral-Notebook/blob/main/Artifact%20survey%20first%20page.png)
@@ -198,8 +213,8 @@ Figure 2.11
 ![Submit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20artifact.png)
 
 Figure 2.12
-# 3. Managing Artifacts in the Parking Lot
-## 3.1 Editing Artifacts in the Parking Lot
+# 5. Managing Artifacts in the Parking Lot
+## 5.1 Editing Artifacts in the Parking Lot
 1. On the Home page, tap the “Complete Parking Lot Artifacts” button. (Figure 3.1)
 
 ![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Complete%20Parking%20Lot.PNG)
@@ -220,7 +235,7 @@ Figure 3.2
 Figure 3.3
 
 4. Tap the back arrow on the upper left corner to go back to the parking lot and edit other artifacts.
-## 3.2 Submitting Artifacts from the Parking Lot to Portfolio
+## 5.2 Submitting Artifacts from the Parking Lot to Portfolio
 1. On the Home page, tap the “Complete Parking Lot Artifacts” button. (Figure 3.4)
 
 ![Complete artifacts button](https://github.com/ucla/Spiral-Notebook/blob/main/New%20Complete%20Parking%20Lot.PNG)
@@ -245,8 +260,8 @@ Figure 3.6
 ![Submit from parking lot](https://github.com/ucla/Spiral-Notebook/blob/main/Submit%20from%20parking%20lot.png)
 
 Figure 3.7
-# 4. Managing My Portfolio
-## 4.1 Viewing My Portfolios and Personal Artifacts
+# 6. Managing My Portfolio
+## 6.1 Viewing My Portfolios and Personal Artifacts
 1. Select a portfolio from the My Portfolios list on the Home page or tap the “View My Portfolios” button to see more and select from the dropdown list.  (Figure 4.1)
 
 ![View my portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/New%20view%20my%20portfolios.PNG)
@@ -260,7 +275,7 @@ Figure 4.1
 
 Figure 4.2
 
-### 4.1.1 Viewing Uploaded Photos/Videos/Documents of the Artifact
+### 6.1.1 Viewing Uploaded Photos/Videos/Documents of the Artifact
 1. Tap the uploaded photo/video/document of the artifact. (Figure 4.2.1)
 
 **Note:** You might need to install another app (MS Office, PDF Viewer etc.) to view the uploaded document.
@@ -273,7 +288,7 @@ Figure 4.2.1
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
-## 4.2 Completing Artifacts
+## 6.2 Completing Artifacts
 1. After selecting a portfolio on My Portfolios page, tap the incomplete artifact (marked with a blue circle icon) you want to submit. (Figure 4.3)
 
 ![Parking lot indicator](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot%20indicator.png)
@@ -293,7 +308,7 @@ Figure 4.4
 
 Figure 4.5
 
-## 4.3 Editing Submitted Artifacts 
+## 6.3 Editing Submitted Artifacts 
 1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to edit. (Figure 4.6)
 
 ![Submitted artifacts list](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot%20indicator.png)
@@ -309,7 +324,7 @@ Figure 4.7
 
 3. Tap the back arrow on the upper left corner to edit other artifacts.
 
-## 4.4 Sharing Artifacts
+## 6.4 Sharing Artifacts
 1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to share. (Figure 4.9)
 
 ![Personal Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/Personal%20Artifacts.png)
@@ -334,8 +349,8 @@ Figure 5.1
 
 Figure 5.2
 
-# 5. Managing Shared Portfolios
-## 5.1 Viewing Shared Portfolios and Shared Artifacts
+# 7. Managing Shared Portfolios
+## 7.1 Viewing Shared Portfolios and Shared Artifacts
 1. On the Home page, select a shared portfolio or tap the “View Shared Portfolios” button to see more and select from the dropdown list. (Figure 6.0)
 
 ![Home Page](https://github.com/ucla/Spiral-Notebook/blob/main/MobileHomePage.png)
@@ -349,7 +364,7 @@ Figure 6.0
 
 Figure 6.1
 
-### 5.1.1 Viewing Uploaded Photos/Videos/Documents of the Shared Artifact
+### 7.1.1 Viewing Uploaded Photos/Videos/Documents of the Shared Artifact
 1. Tap the uploaded photo/video/document of the artifact. (Figure 6.1.1)
 
 **Note:** You might need to install another app (MS Office, PDF Viewer etc.) to view the uploaded document.
@@ -362,7 +377,7 @@ Figure 6.1.1
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download, tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
-## 5.2 Editing Shared Artifacts
+## 7.2 Editing Shared Artifacts
 
 1. After selecting a shared portfolio, tap the shared artifact you want to edit. (Figure 6.2)
 
@@ -387,9 +402,9 @@ Figure 6.4
 
 4. Repeat steps 2 and 3 to edit other uploads/responses. Tap the “Save” button after making all changes.
 
-## 5.3 Managing Comments and Reactions
+## 7.3 Managing Comments and Reactions
 
-### 5.3.1 Viewing Comments and Reactions
+### 7.3.1 Viewing Comments and Reactions
 
 1. After selecting a shared portfolio, tap the artifact to open and then tap the “Comments” button  (Figure 6.5)
 
@@ -403,7 +418,7 @@ Figure 6.5
 
 Figure 6.6
 
-### 5.3.2 Adding Comments and Replies
+### 7.3.2 Adding Comments and Replies
 1. Open a shared artifact where you want to add a comment and/or reaction to.
 2. Tap the “Comments” button. 
 3. To add a reaction, tap the emoji
@@ -419,7 +434,7 @@ Figure 6.7
 
 Figure 6.8
 
-### 5.3.3 Editing and Deleting Comments
+### 7.3.3 Editing and Deleting Comments
 
 1. Tap the “Edit” button of the comment you want to edit or delete. (Figure 6.9)
 
@@ -435,7 +450,7 @@ Figure 6.9
 **Note:** You can only delete your own comments and not others.
 4. Tap the back arrow button to edit/delete comments on other shared artifacts. 
 
-### 5.3.4 Adding Reactions
+### 7.3.4 Adding Reactions
 
 1. Open a shared artifact where you want to add a reaction and then tap the “Comments” button. (Figure 7.0)
 
@@ -451,7 +466,7 @@ Figure 7.1
 
 3. Tap the back arrow button to add reaction to other shared artifacts. 
 
-### 5.3.5 Editing and Deleting Reactions
+### 7.3.5 Editing and Deleting Reactions
 
 1. To edit your reaction, tap the current and then tap a different reaction emoji.
 
@@ -463,22 +478,15 @@ Figure 7.1
 
 3. Tap the back arrow button to edit/delete your reaction from other shared artifacts.
 
-# 6. Sending App Feedback
+# 8. Logging Out of the App
 
-* Help us make this app better. If you have any feedback or issues please submit a bug report by going to the Home page and tapping the “Give Feedback” link or icon located at the bottom. Fill in the SPIRAL App Feedback Form and then tap the “Submit” button (Figure 7.2)
+* Tap the Settings icon on the footer navigation bar. 
+* Tap "Log Out" and then select "Confirm". (Figure 7.2)
 
-![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/GiveFeedback.png)
-![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/FeedbackForm.png)
+![Footer Navigation Bar](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
+![Logout](https://github.com/ucla/Spiral-Notebook/blob/main/Logout.PNG)
 
 Figure 7.2
-
-# 7. Logging Out of the App
-
-* Go to the Home page and then tap the log out icon on the upper right corner. (Figure 7.3)
-
-![Log Out](https://github.com/ucla/Spiral-Notebook/blob/main/Logout.png)
-
-Figure 7.3
 
 
 
