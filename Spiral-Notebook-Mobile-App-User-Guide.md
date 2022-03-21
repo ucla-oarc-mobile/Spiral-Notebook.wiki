@@ -478,15 +478,34 @@ Figure 7.1
 
 3. Tap the back arrow button to edit/delete your reaction from other shared artifacts.
 
-# 8. Logging Out of the App
+# 8. Viewing App Notifications
+1. Tap the “Notifications” icon on the footer navigation bar which appears on the Home, Contact and Settings page. (Figure 7.2)
 
-* Tap the Settings icon on the footer navigation bar. 
-* Tap "Log Out" and then select "Confirm". (Figure 7.2)
-
-![Footer Navigation Bar](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
-![Logout](https://github.com/ucla/Spiral-Notebook/blob/main/Logout.PNG)
+![Notifications icon on the footer nav](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
 
 Figure 7.2
+2. Wait for the app to finish fetching the notifications.
+3. Tap the notification to open. (Figure 7.3)
+
+![Notifications List](https://github.com/ucla/Spiral-Notebook/blob/main/Notifications.png)
+
+Figure 7.3
+
+**Note:** If you are on the Notifications page for quite some time, navigate away from it then back to refresh the list.
+
+# 9. Logging Out of the App
+1. Tap the “Settings” icon on the footer navigation bar which appears on the Home, Contact and Notifications page. (Figure 7.3)
+2. Tap “Log Out”. (Figure 7.4)
+
+![Settings](https://github.com/ucla/Spiral-Notebook/blob/main/Settings.png)
+
+Figure 7.4
+
+3. Select “Confirm”. (Figure 7.5)
+
+![Confirm log out](https://github.com/ucla/Spiral-Notebook/blob/main/Confirm%20Log%20Out.png)
+
+Figure 7.5
 
 
 
