@@ -138,6 +138,103 @@ Figure 2.15
 Figure 2.16
 
 # 3. Managing Shared Portfolios
+## 3.1 Creating New Shared Portfolios as a PLC Lead
+1. Go to Shared Portfolios and then click the “Create New Shared Portfolio” button. (Figure 3.0)
+
+![Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
+
+Figure 3.0
+
+2. Complete the Summary section by entering the shared portfolio name, selecting the grade level(s) and subject, entering the portfolio topic, PLC name and goals. (Figure 3.1)
+
+![Create New Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/Create%20New%20Shared%20Portfolios.png)
+
+Figure 3.1
+
+### 3.1.1 Configuring the Shared Artifact Questions
+#### 3.1.1.1 Hiding and Showing Questions
+* Scroll down to the Questions section and switch the toggle to either hide or show the question. Questions marked with a lock icon will not be editable. (Figure 3.2)
+
+**Note:** Switching the toggle to X icon means the question will be hidden from the shared artifact survey while a checkmark icon means the question will be shown.  
+
+![Shared Portfolio Questions](https://github.com/ucla/Spiral-Notebook/blob/main/Shared%20Portfolio%20Questions.png)
+
+Figure 3.2
+
+#### 3.1.1.2 Managing Responses to Single Selection/Multiple Response Questions
+* You can manage the choices that will appear on a single selection and multiple response question by typing in a new choice in the responses box or deleting a choice. Make sure to separate each choice with a comma. 
+
+**Note:** If the question does not have a textbox for its responses that means you cannot change them. (Figure 3.3) 
+
+![Shared Portfolio Question Responses](https://github.com/ucla/Spiral-Notebook/blob/main/Shared%20Portfolio%20Question%20Responses.png)
+
+Figure 3.3
+#### 3.1.1.3 Changing Question Texts
+* Type in the new question text in the “Question” text box. (Figure 3.4)
+
+**Note:** If the question does not have a textbox that means it cannot be changed.
+
+#### 3.1.1.4 Adding New Questions
+* Scroll down to the bottom of the page and then click the “+ Add Question” button. (Figure 3.4)
+
+![Add Question](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Question.png)
+
+Figure 3.4
+
+* Fill in the “Question” text box and select the type of question by clicking the “Question Type” dropdown list. (Figure 3.5)
+
+![Question Types](https://github.com/ucla/Spiral-Notebook/blob/main/Question%20Types.png)
+
+Figure 3.5
+
+* If adding a single selection or multiple response question, add the choices by typing into the responses textbox separating each with a comma. (Figure 3.6)
+
+![Question Responses](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Question%20Responses.png)
+
+Figure 3.6
+### 3.1.2 Saving the New Shared Portfolio
+* After filling in the new shared portfolio summary and setting up its questions, click the “Save” button on the bottom of the page. To stop the creation of a new shared portfolio, click the “Cancel” button. (Figure 3.7)
+
+![Save Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20Shared%20Portfolio.png)
+
+Figure 3.7
+### 3.1.3 Adding Participants to the Shared Portfolio
+1. Click the “Edit” button of the shared portfolio. (Figure 3.8)
+
+![Edit Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Shared%20Portfolio.png)
+
+Figure 3.8
+2. Click the “Edit Participants” button. (Figure 3.9)
+
+![Edit Shared Portfolio Form](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Shared%20Portfolio%20Form.png)
+
+Figure 3.9
+
+3. Add a participant by selecting a teacher from the left table, you can search by their email address if the list is long. Wait until they appear on the “Portfolio Participants” list on the right before selecting another teacher. (Figure 4.0)
+
+![Add Existing Teacher](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Existing%20Teacher.png)
+
+Figure 4.0
+
+4. If the teacher is not listed in the left table, enter their valid email address and then click “Invite” (Figure 4.1.A). Wait until they appear on the “Portfolio Participants” list (Figure 4.1.B) before inviting another new participant. Notify the teacher to check their email for the invitation to join the shared portfolio.
+
+![Invite New Teacher](https://github.com/ucla/Spiral-Notebook/blob/main/Invite%20New%20Teacher.png)
+
+Figure 4.1.A
+
+
+
+Figure 4.1.B
+If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
+
+
+
+
+
+Click the “Save” button. (Figure 4.2)
+
+Figure 4.2
+
 ## 3.1 Viewing Shared Portfolios
 1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 3.0) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 3.1)
 ![Web Shared Portfolios Dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfoliosDashboard.png)
