@@ -222,28 +222,25 @@ Figure 4.0
 
 Figure 4.1.A
 
-
+![Portfolio Participants](https://github.com/ucla/Spiral-Notebook/blob/main/Portfolio%20Participants.png)
 
 Figure 4.1.B
-If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
 
-
-
-
-
-Click the “Save” button. (Figure 4.2)
+5. If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
+6. Click the “Save” button. (Figure 4.2)
 
 Figure 4.2
 
-## 3.1 Viewing Shared Portfolios
-1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 3.0) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 3.1)
+## 3.2 Viewing Shared Portfolios
+1. Select a portfolio from the Shared Portfolios list on the Portfolio Dashboard page (Figure 4.3.A) or from the “Select Portfolio” dropdown list on Shared Portfolios page (Figure 4.3.B).
+
 ![Web Shared Portfolios Dashboard](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfoliosDashboard.png)
 
-Figure 3.0
+Figure 4.3.A
 
 ![Web Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
 
-Figure 3.1
+Figure 4.3.B
 
 ## 3.2 Leaving Shared Portfolios
 1. Select a shared portfolio and then click the “Leave” button located in its Summary section. (Figure 3.2)
