@@ -242,12 +242,94 @@ Figure 4.3.A
 
 Figure 4.3.B
 
-## 3.2 Leaving Shared Portfolios
-1. Select a shared portfolio and then click the “Leave” button located in its Summary section. (Figure 3.2)
+## 3.3 Leaving Shared Portfolios
+1. Select a shared portfolio and then click the “Leave” button located in its Summary section. (Figure 4.4)
 
 ![Leave Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/LeaveSharedPortfolio.png)
 
-Figure 3.2
+Figure 4.4
+## 3.4. Editing and Deleting Shared Portfolios as a PLC Lead
+* Click the “Edit” button of the shared portfolio. (Figure 4.5)
+
+![Edit Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedPortfolio.png)
+
+Figure 4.5
+
+3.4.1 Deleting Shared Portfolios
+* To delete a shared portfolio, click the “Delete shared portfolio” button on the upper right corner of the page and then select “Yes”. (Figure 4.6)
+**Note:** You can only delete shared portfolios without artifacts.
+
+![Delete Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Shared%20Portfolio.png)
+
+Figure 4.6
+### 3.4.2 Editing Shared Portfolio Summary
+1. Type in your changes to the shared portfolio name, topic, PLC name and goals text boxes. 
+2. Click on the grade level(s) and subject dropdown lists to change. (Figure 4.7)
+
+![Edit Shared Portfolio Form](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20Shared%20Portfolio%20Form.png)
+
+Figure 4.7
+### 3.4.3 Editing Shared Portfolio Participants
+1. Click the “Edit Participants” button. (Figure 4.7)
+2. Add a participant by selecting a teacher from the left table, you can search by their email address if the list is long. Wait until they appear on the “Portfolio Participants” list on the right before selecting another teacher. (Figure 4.9)
+
+![Add Existing Teacher](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Existing%20Teacher.png)
+
+Figure 4.9
+
+3. If the teacher is not listed in the left table, enter their valid email address and then click “Invite” (Figure 4.10.A). Wait until they appear on the “Portfolio Participants” list (Figure 4.10.B) before inviting another new participant. Notify the teacher to check their email for the invitation to join the shared portfolio.
+
+![Invite New Teacher](https://github.com/ucla/Spiral-Notebook/blob/main/Invite%20New%20Teacher.png)
+
+Figure 4.10.A
+
+![Portfolio Participants](https://github.com/ucla/Spiral-Notebook/blob/main/Portfolio%20Participants.png)
+
+Figure 4.10.B
+If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
+
+
+
+
+
+
+
+Click the “Save” button.. (Figure 5.0)
+
+Figure 5.0
+3.4.4 Editing Shared Artifact Questions
+3.4.4.1 Hiding and Showing Questions
+Scroll down to the Questions section and switch the toggle to either hide or show the question. Questions marked with a lock icon will not be editable. (Figure 5.1)
+Note: Switching the toggle to X icon means the question will be hidden from the shared artifact survey while a checkmark icon means the question will be shown.  
+
+Figure 5.1
+
+3.4.4.2 Managing Responses to Single Selection/Multiple Response Questions
+You can manage the choices that will appear on a single selection and multiple response question by typing in a new choice in the responses box or deleting a choice. Make sure to separate each choice with a comma. 
+Note: If the question does not have a textbox for its responses that means you cannot change them. (Figure 5.2) 
+
+Figure 5.2 
+3.4.4.3 Changing Question Texts
+Type in the new question text in the “Question” text box. (Figure 5.2)
+Note: If the question does not have a textbox that means it cannot be changed.
+3.4.4.4 Adding New Questions
+Scroll down to the bottom of the page and then click the “+ Add Question” button. (Figure 5.3)
+
+Figure 5.3
+
+
+
+Fill in the “Question” text box and select the type of question by clicking the “Question Type” dropdown list. (Figure 5.4)
+
+Figure 5.4
+If adding a single selection or multiple response question, add the choices by typing into the responses textbox separating each with a comma. (Figure 5.5)
+
+Figure 5.5
+3.4.5 Saving the Edited Shared Portfolio
+After making your changes on the shared portfolio summary and its questions, click the “Save” button on the bottom of the page. To discard the changes, click the “Cancel” button. (Figure 5.6)
+
+Figure 5.6
+
 
 ## 3.3 Managing Shared Artifacts
 ### 3.3.1 Viewing and Comparing Shared Artifacts
