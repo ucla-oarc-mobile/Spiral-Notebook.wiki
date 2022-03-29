@@ -354,48 +354,49 @@ Figure 5.7
 
 Figure 5.8
 
-6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 3.5)
+6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 5.9)
 
 ![Web Shared Photos](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPhotos.png)
 
-Figure 3.5
+Figure 5.9
 
-### 3.3.2 Editing and Deleting Shared Artifacts
+### 3.5.2 Editing and Deleting Shared Artifacts
 
-1. Select the shared artifact and then scroll down to access its “Edit” button. (Figure 3.6)
+1. Select the shared artifact and then scroll down to access its “Edit” button. (Figure 6.0)
 
 ![Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
-Figure 3.6
+Figure 6.0
 
 2. Make your changes onto the Edit Shared Artifact questionnaire.
-3. To delete the shared artifact, click the “Delete Artifact” button at the top. (Figure 3.7)
+3. To delete the shared artifact, click the “Delete Artifact” button at the top. (Figure 6.1)
 
 **Note:** You can edit and delete other teacher’s shared artifacts, so please be careful before proceeding with the action.
 
 ![Edit Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Edit%20Artifact%202.png)
 
-Figure 3.7
+Figure 6.1
 
-4. Scroll down to edit more data and then click the “Save” button. If you do not want to save your changes, click the “Cancel” button. (Figure 3.8)
+4. Scroll down to edit more data and then click the “Save” button. If you do not want to save your changes, click the “Cancel” button. (Figure 6.2)
 
 ![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/WebSaveSharedArtifactChanges.png)
 
-Figure 3.8
+Figure 6.2
 
-### 3.3.3 Managing Comments and Reactions to Shared Artifacts
+### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
-**3.3.3.1 Adding New Comments**
+**3.5.3.1 Adding New Comments**
 
 1. Open a shared artifact where you want to add a comment to. 
-2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 3.9)
+2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 6.3)
+
 ![Web Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifactComments.png)
 
-Figure 3.9
+Figure 6.3
 
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 
-**3.3.3.2 Editing and Deleting Comments**
+**3.5.3.2 Editing and Deleting Comments**
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
 
@@ -406,23 +407,23 @@ Figure 3.9
 
 **Note:** You can only delete your own comment and not others.
 
-4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 3.10)
+4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 6.4)
 
 ![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
-Figure 3.10
+Figure 6.4
 
-**3.3.3.3 Adding New Reactions**
+**3.5.3.3 Adding New Reactions**
 
-1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 3.11)
+1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 6.5)
 
 ![Web Add Reaction](https://github.com/ucla/Spiral-Notebook/blob/main/WebAddReaction.png)
 
-Figure 3.11
+Figure 6.5
 
 2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
 
-**3.3.3.4 Editing and Deleting Reactions**
+**3.5.3.4 Editing and Deleting Reactions**
 
 1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
 
@@ -432,62 +433,62 @@ Figure 3.11
 
 **Note:** You can only delete your own reactions and not others.
 
-3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 3.11)
+3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 6.5)
 # 4. Managing Invitations to Join Shared Portfolios
 ## 4.1 Viewing Shared Portfolio Invitations and Artifacts
 1. On the Portfolio Dashboard page, scroll down to view the Invitations to Join Shared Portfolios list. 
-2. Select an invitation. (Figure 4.0)
+2. Select an invitation. (Figure 6.6)
 
 ![Web Invitations Table](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Invitations%20Table.png)
 
-Figure 4.0
+Figure 6.6
 
 3. More information about the shared portfolio appears in the Summary section.
-4. To view one shared artifact, select it from the Artifacts list. (Figure 4.1) 
+4. To view one shared artifact, select it from the Artifacts list. (Figure 6.7) 
 
 ![Invitation Details Page](https://github.com/ucla/Spiral-Notebook/blob/main/Invitation%20Details%20Page.png)
 
-Figure 4.1
+Figure 6.7
 
-5. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list. (Figure 4.2)
+5. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list. (Figure 6.8)
 
 ![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
 
-Figure 4.2
+Figure 6.8
 
 ## 4.2 Accepting Invitations
-1. To join a shared portfolio, click the “Accept invitation” button. (Figure 4.3)
+1. To join a shared portfolio, click the “Accept invitation” button. (Figure 6.9)
 
 ![Accept Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Accept%20Invitation.png)
 
-Figure 4.3
+Figure 6.9
 
 ## 4.3 Declining Invitations
-1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 4.4)
+1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 7.0)
 
 ![Delete Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Invitation.png)
 
-Figure 4.4
+Figure 7.0
 
 # 5. Sending Web App Feedback
 
-* Help us make this app better. If you have any feedback or issues please submit a bug report by clicking the “Give Feedback” button at the bottom of any page (Figure 5.0). Fill in the SPIRAL App Feedback Form and then click the “Submit” button (Figure 5.1)
+* Help us make this app better. If you have any feedback or issues please submit a bug report by clicking the “Give Feedback” button at the bottom of any page (Figure 7.1). Fill in the SPIRAL App Feedback Form and then click the “Submit” button (Figure 7.2)
 
 ![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/WebGiveFeedback.png)
 
-Figure 5.0
+Figure 7.1
 
 ![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/WebFeedbackForm.png)
 
-Figure 5.1
+Figure 7.2
 
 # 6. Logging Out of the Web App
 
-* Click your name on the upper right corner of the page and then click “Log Out”. (Figure 6.0)
+* Click your name on the upper right corner of the page and then click “Log Out”. (Figure 7.3)
 
 ![Log Out](https://github.com/ucla/Spiral-Notebook/blob/main/WebLogout.png)
 
-Figure 6.0
+Figure 7.3
 
 
 
