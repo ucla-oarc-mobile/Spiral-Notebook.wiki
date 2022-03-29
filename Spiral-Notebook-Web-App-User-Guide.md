@@ -321,32 +321,38 @@ Figure 5.3
 
 * Fill in the “Question” text box and select the type of question by clicking the “Question Type” dropdown list. (Figure 5.4)
 
+![Question Types](https://github.com/ucla/Spiral-Notebook/blob/main/Question%20Types.png)
+
 Figure 5.4
-If adding a single selection or multiple response question, add the choices by typing into the responses textbox separating each with a comma. (Figure 5.5)
+
+* If adding a single selection or multiple response question, add the choices by typing into the "Responses" textbox separating each with a comma. (Figure 5.5)
+
+![Add Question Responses](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Question%20Responses.png)
 
 Figure 5.5
-3.4.5 Saving the Edited Shared Portfolio
-After making your changes on the shared portfolio summary and its questions, click the “Save” button on the bottom of the page. To discard the changes, click the “Cancel” button. (Figure 5.6)
+### 3.4.5 Saving the Edited Shared Portfolio
+* After making your changes on the shared portfolio summary and its questions, click the “Save” button on the bottom of the page. To discard the changes, click the “Cancel” button. (Figure 5.6)
+
+![Save Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20Shared%20Portfolio.png)
 
 Figure 5.6
 
-
-## 3.3 Managing Shared Artifacts
-### 3.3.1 Viewing and Comparing Shared Artifacts
+## 3.5 Managing Shared Artifacts
+### 3.5.1 Viewing and Comparing Shared Artifacts
 1. Click the “Filter By” button to select tags and/or type into the Keywords text box to search for specific shared artifacts in the selected portfolio.
-2. To view one shared artifact, select it from the Artifacts list. (Figure 3.3)
+2. To view one shared artifact, select it from the Artifacts list. (Figure 5.7)
 
 ![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
-Figure 3.3
+Figure 5.7
 
 3. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list.
 4. Scroll down on the opened artifacts to view more data. Use the next and previous arrow buttons next to each of the uploaded photo/video/files to see more.
-5. To view other shared artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 3.4)
+5. To view other shared artifacts, click the selected artifacts to deselect and then click the checkbox of other artifacts. (Figure 5.8)
 
 ![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
 
-Figure 3.4
+Figure 5.8
 
 6. To view the attached photo/video/file to the artifact, click its thumbnail. For the attached photos popup, use the next and previous arrow buttons to see more. (Figure 3.5)
 
