@@ -286,40 +286,40 @@ Figure 4.10.A
 ![Portfolio Participants](https://github.com/ucla/Spiral-Notebook/blob/main/Portfolio%20Participants.png)
 
 Figure 4.10.B
-If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
 
+4. If you need to remove a teacher from the shared portfolio, click their “X” button on the right.
+5. Click the “Save” button. (Figure 4.10.B)
+### 3.4.4 Editing Shared Artifact Questions
+#### 3.4.4.1 Hiding and Showing Questions
+* Scroll down to the Questions section and switch the toggle to either hide or show the question. Questions marked with a lock icon will not be editable. (Figure 5.1)
 
+**Note:** Switching the toggle to X icon means the question will be hidden from the shared artifact survey while a checkmark icon means the question will be shown.  
 
-
-
-
-
-Click the “Save” button.. (Figure 5.0)
-
-Figure 5.0
-3.4.4 Editing Shared Artifact Questions
-3.4.4.1 Hiding and Showing Questions
-Scroll down to the Questions section and switch the toggle to either hide or show the question. Questions marked with a lock icon will not be editable. (Figure 5.1)
-Note: Switching the toggle to X icon means the question will be hidden from the shared artifact survey while a checkmark icon means the question will be shown.  
+![Shared Portfolio Questions](https://github.com/ucla/Spiral-Notebook/blob/main/Shared%20Portfolio%20Questions.png)
 
 Figure 5.1
 
-3.4.4.2 Managing Responses to Single Selection/Multiple Response Questions
-You can manage the choices that will appear on a single selection and multiple response question by typing in a new choice in the responses box or deleting a choice. Make sure to separate each choice with a comma. 
-Note: If the question does not have a textbox for its responses that means you cannot change them. (Figure 5.2) 
+#### 3.4.4.2 Managing Responses to Single Selection/Multiple Response Questions
+* You can manage the choices that will appear on a single selection and multiple response question by typing in a new choice in the responses box or deleting a choice. Make sure to separate each choice with a comma. 
+
+**Note:** If the question does not have a textbox for its responses that means you cannot change them. (Figure 5.2) 
+
+![Shared Portfolio Question Responses](https://github.com/ucla/Spiral-Notebook/blob/main/Shared%20Portfolio%20Question%20Responses.png)
 
 Figure 5.2 
-3.4.4.3 Changing Question Texts
-Type in the new question text in the “Question” text box. (Figure 5.2)
-Note: If the question does not have a textbox that means it cannot be changed.
-3.4.4.4 Adding New Questions
-Scroll down to the bottom of the page and then click the “+ Add Question” button. (Figure 5.3)
+#### 3.4.4.3 Changing Question Texts
+* Type in the new question text in the “Question” text box. (Figure 5.2)
+
+**Note:** If the question does not have a textbox that means it cannot be changed.
+
+#### 3.4.4.4 Adding New Questions
+* Scroll down to the bottom of the page and then click the “+ Add Question” button. (Figure 5.3)
+
+![Add Question](https://github.com/ucla/Spiral-Notebook/blob/main/Add%20Question.png)
 
 Figure 5.3
 
-
-
-Fill in the “Question” text box and select the type of question by clicking the “Question Type” dropdown list. (Figure 5.4)
+* Fill in the “Question” text box and select the type of question by clicking the “Question Type” dropdown list. (Figure 5.4)
 
 Figure 5.4
 If adding a single selection or multiple response question, add the choices by typing into the responses textbox separating each with a comma. (Figure 5.5)
