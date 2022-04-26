@@ -66,13 +66,11 @@ Figure E
 
 Figure 1.1
 ## 1.5 Resetting Password
-1. If you forgot your password and are unable to login to your account please go to https://spiralproject.org/ on your web browser and click the "Login" button. Click the "Forgot your password?" link, enter your email address and then click the "Submit" button. (Figure 1.2)
+1. If you forgot your password and are unable to login to your account, tap "Forgot Password?" from the Login page. Enter your e-mail address and then tap "Submit". Tap "Close" or "OK" on the confirmation popup. On iOS device, tap "Done" to go back to the Login page (Figure 1.2)
 
 **Note:** Make sure to enter the email address associated with your Spiral Notebook teacher account.
 
-![Web Landing page](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Landing%20Page.PNG)
-![Web Forgot Password page](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Forgot%20Password.PNG)
-![Web Reset Password page](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reset%20Password.PNG)
+![Mobile Forgot Password](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Forgot%20Password.png)
 
 Figure 1.2
 
