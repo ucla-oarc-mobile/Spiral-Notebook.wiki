@@ -482,6 +482,7 @@ Figure 7.1
 ![Notifications icon on the footer nav](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
 
 Figure 7.2
+
 2. Wait for the app to finish fetching the notifications.
 3. Tap the notification to open. (Figure 7.3)
 
