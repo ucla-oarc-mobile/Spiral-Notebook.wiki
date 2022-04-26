@@ -88,9 +88,9 @@ Figure 1.3
 Figure 1.4
 
 # 3. Sending App Feedback
-* Help us make this app better. If you have any feedback or issues please submit a bug report by going to the Home page and tapping the “Give Feedback” link or icon located at the bottom. Fill in the SPIRAL App Feedback Form and then tap the “Submit” button (Figure 1.5)
+* Help us make this app better. If you have any feedback or issues please submit a bug report by going to “Help” (from the footer navigation bar) > "Give Feedback" . Fill in the SPIRAL App Feedback Form and then tap the “Submit” button (Figure 1.5)
 
-![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/GiveFeedback.png)
+![Mobile Help ](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Help.PNG)
 ![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/FeedbackForm.png)
 
 (Figure 1.5)
