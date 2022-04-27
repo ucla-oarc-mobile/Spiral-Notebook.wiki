@@ -313,10 +313,9 @@ Figure 4.5
 
 Figure 4.6
 
-2. To make changes to the artifact, tap the “Edit >” button of the uploads and/or responses you want to change (**Note:** Scroll down on the page to see more responses). Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7.A)
+2. To make changes to the artifact, tap the “Edit >” button of the uploads and/or responses you want to change (**Note:** Scroll down to see more responses). Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7.A)
 
-![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
-![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
+![Mobile Edit Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Edit%20Artifact.png)
 
 Figure 4.7.A
 
