@@ -514,6 +514,15 @@ Figure 7.4
 
 Figure 7.5
 
+# 10. Getting Help on Using the App
+* Tap "Help" from the bottom navigation bar
+* Select "Contact Us" to get the email address where to report a technical issue/bug. (**Note:** Go to "Settings" > "About" and do a screenshot of diagnostic information to send along with the issue/bug report for helpful troubleshooting)
+* Select "Help" to view the Spiral Notebook mobile app user guide
+
+![Mobile Help ](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Help.png)
+
+Figure 7.6
+
 
 
 
