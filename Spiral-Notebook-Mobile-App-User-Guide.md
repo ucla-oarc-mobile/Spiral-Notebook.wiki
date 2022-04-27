@@ -306,21 +306,27 @@ Figure 4.4
 
 Figure 4.5
 
-## 6.3 Editing Submitted Artifacts 
-1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to edit. (Figure 4.6)
+## 6.3 Editing and Deleting Artifacts 
+1. After selecting a portfolio on My Portfolios page, tap the artifact you want to edit or delete. (Figure 4.6)
 
 ![Submitted artifacts list](https://github.com/ucla/Spiral-Notebook/blob/main/Parking%20lot%20indicator.png)
 
 Figure 4.6
 
-2. Tap the “Edit >” button of the uploads and/or responses you want to change (**Note:** Scroll down on the page to see more responses). Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7)
+2. To make changes to the artifact, tap the “Edit >” button of the uploads and/or responses you want to change (**Note:** Scroll down on the page to see more responses). Edit your responses by typing into the text box or selecting a different choice(s). Tap the “Save” button. (Figure 4.7.A)
 
 ![Edit artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Edit%20artifact.png)
 ![Save edit](https://github.com/ucla/Spiral-Notebook/blob/main/Save%20edit.png)
 
-Figure 4.7
+Figure 4.7.A
 
-3. Tap the back arrow on the upper left corner to edit other artifacts.
+3. To delete an artifact, tap the trash icon on the upper right corner then select "Delete" on the confirmation popup. (Figure 4.7.B)
+
+![Mobile Delete Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Delete%20Artifact.png)
+
+Figure 4.7.B
+
+4. Tap the back arrow on the upper left corner to edit or delete other artifacts.
 
 ## 6.4 Sharing Artifacts
 1. After selecting a portfolio on My Portfolios page, tap the submitted artifact you want to share. (Figure 4.9)
