@@ -398,7 +398,9 @@ Figure 6.2
 
 Figure 6.3
 
-3. To delete a shared artifact, tap the trash icon on the upper right corner then select "Delete" on the confirmation popup. (**Note:** You can only delete a shared artifact if it does not have any comments and/or reactions)(Figure 6.4)
+3. To delete a shared artifact, tap the trash icon on the upper right corner then select "Delete" on the confirmation popup. (Figure 6.4)
+
+(**Note:** You can only delete a shared artifact if it does not have any comments and/or reactions)
 
 ![Mobile Delete Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Delete%20Shared%20Artifact.png)
 
