@@ -406,7 +406,7 @@ Figure 6.3
 
 Figure 6.4
 
-4. Repeat steps 2 and 3 to edit other uploads/responses. Tap the “Save” button after making all changes.
+4. Repeat the steps above to edit or delete a shared artifact.
 
 ## 7.3 Managing Comments and Reactions
 
