@@ -380,7 +380,7 @@ Figure 6.1.1
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, wait for the photo/video/document to finish downloading. If they do not auto-download, tap the "..." button and select "Download". If after downloading the photo/video/document does not show, go to your device's Files > Downloads and open the photo/video/document from there. Switch back to the Spiral Notebook app to go back to your artifact after viewing the uploaded photo/video/document.
 
-## 7.2 Editing Shared Artifacts
+## 7.2 Editing and Deleting Shared Artifacts
 
 1. After selecting a shared portfolio, tap the shared artifact you want to edit. (Figure 6.2)
 
@@ -388,18 +388,19 @@ Figure 6.1.1
 
 Figure 6.2
 
-2. Tap the “Edit >” button of the uploads or responses you want to change. (Figure 6.3)
+2. To make changes to the artifact, tap the “Edit >” button of the uploads or responses. Tap the “Save” button to apply the changes or “Cancel” button to ignore it. (Figure 6.3)
 
 **Note:** Scroll down on the page to see more responses. 
 
 ![Edit Shared Artifact Uploads](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactUploads.png)
 ![Edit Shared Artifact Responses](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactResponses.png)
+![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/SaveSharedArtifactChanges.png)
 
 Figure 6.3
 
-3. Make the necessary changes to the uploads and/or responses and then tap the “Save” button to apply the changes or “Cancel” button to ignore it. (Figure 6.4)
+3. To delete a shared artifact, tap the trash icon on the upper right corner then select "Delete" on the confirmation popup.  (Figure 6.4)
 
-![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/SaveSharedArtifactChanges.png)
+![Mobile Delete Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Delete%20Shared%20Artifact.png)
 
 Figure 6.4
 
