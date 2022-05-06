@@ -464,7 +464,9 @@ Figure 6.9
 
 Figure 7.0
 
-2. Tap the reaction emoji to add (a count will increase which indicates the adding of the reaction to the shared artifact).
+2. Tap the reaction emoji to add, see the meaning of each below (a count will increase which indicates the adding of the reaction to the shared artifact).
+
+![Reaction Emoji Legend](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Reaction%20Legend.png)
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
