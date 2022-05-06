@@ -385,7 +385,7 @@ Figure 6.2
 
 ### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
-**3.5.3.1 Adding New Comments**
+#### 3.5.3.1 Adding New Comments
 
 1. Open a shared artifact where you want to add a comment to. 
 2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 6.3)
