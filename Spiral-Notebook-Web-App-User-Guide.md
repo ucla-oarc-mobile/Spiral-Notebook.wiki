@@ -396,7 +396,7 @@ Figure 6.3
 
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 
-**3.5.3.2 Editing and Deleting Comments**
+#### 3.5.3.2 Editing and Deleting Comments
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
 
@@ -413,7 +413,7 @@ Figure 6.3
 
 Figure 6.4
 
-**3.5.3.3 Adding New Reactions**
+#### 3.5.3.3 Adding New Reactions
 
 1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 6.5)
 
@@ -423,7 +423,7 @@ Figure 6.5
 
 2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
 
-**3.5.3.4 Editing and Deleting Reactions**
+#### 3.5.3.4 Editing and Deleting Reactions
 
 1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
 
