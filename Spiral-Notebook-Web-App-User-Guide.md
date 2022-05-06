@@ -415,7 +415,9 @@ Figure 6.4
 
 #### 3.5.3.3 Adding New Reactions
 
-1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction. (Figure 6.5)
+1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction, see the meaning of each reactions below. (Figure 6.5)
+
+![Reaction Emoji Legend](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reaction%20Legend.png)
 
 ![Web Add Reaction](https://github.com/ucla/Spiral-Notebook/blob/main/WebAddReaction.png)
 
