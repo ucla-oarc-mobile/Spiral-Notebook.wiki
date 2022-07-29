@@ -285,12 +285,9 @@ Figure 4.2.1
 
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, follow the steps below to view the uploaded photo/video/document:
-
- a. Tap the photo to view, once done viewing switch back to the Spiral Notebook app.
-
- b. Tap the video and then wait for it to finish downloading. If it did not auto-download tap the "..." button and select "Download". If after downloading, the video does not play, go to your device's Files > Downloads and open the video from there. When done playing the video, switch back to the Spiral Notebook app.
-
- c. Tap the document, wait for it to download and then tap the downloaded document to view. Switch back to Spiral Notebook app to view other uploaded files.
+   * Tap the photo to view, once done viewing switch back to the Spiral Notebook app.
+   * Tap the video and then wait for it to finish downloading. If it did not auto-download tap the "..." button and select "Download". If after downloading, the video does not play, go to your device's Files > Downloads and open the video from there. When done playing the video, switch back to the Spiral Notebook app.
+   * Tap the document, wait for it to download and then tap the downloaded document to view. Switch back to Spiral Notebook app to view other uploaded files.
 
 ## 6.2 Completing Artifacts
 1. After selecting a portfolio on My Portfolios page, tap the incomplete artifact (marked with a blue circle icon) you want to submit. (Figure 4.3)
@@ -385,12 +382,9 @@ Figure 6.1.1
 
 2. On iOS, wait for the photo/video/document to load then tap the Done button to go back to the artifact.
 3. On Android, follow the steps below to view the uploaded photo/video/document:
-
- a. Tap the photo to view, once done viewing switch back to the Spiral Notebook app.
-
- b. Tap the video and then wait for it to finish downloading. If it did not auto-download tap the "..." button and select "Download". If after downloading, the video does not play, go to your device's Files > Downloads and open the video from there. When done playing the video, switch back to the Spiral Notebook app.
-
- c. Tap the document, wait for it to download and then tap the downloaded document to view. Switch back to Spiral Notebook app to view other uploaded files.
+   * Tap the photo to view, once done viewing switch back to the Spiral Notebook app.
+   * Tap the video and then wait for it to finish downloading. If it did not auto-download tap the "..." button and select "Download". If after downloading, the video does not play, go to your device's Files > Downloads and open the video from there. When done playing the video, switch back to the Spiral Notebook app.
+   * Tap the document, wait for it to download and then tap the downloaded document to view. Switch back to Spiral Notebook app to view other uploaded files.
 
 ## 7.2 Editing and Deleting Shared Artifacts
 
