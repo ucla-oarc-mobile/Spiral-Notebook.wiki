@@ -133,8 +133,10 @@ Figure 2.3
 * Take a photo and then tap “Use Photo”
 * Repeat the steps above to capture another photo.
 ## 4.2 Adding Videos
-**Note:**  Follow these steps to make the video size smaller resulting in a faster upload time. On an iOS device, go to the phone's Settings > Camera > Record Video > and select the lowest available "720p HD at 30 fps". To change the video settings on Android, open the Camera app on the phone > switch to Video > tap the Settings icon at the top and select the lowest available "Full HD (1080p) at 30 fps".
 
+Before uploading any videos make sure to follow these steps to make the video size smaller resulting in a faster upload time. 
+* On an iOS device, go to the phone's Settings > Camera > Record Video > and select the lowest available "720p HD at 30 fps". 
+* On Android, open the Camera app on the phone > switch to Video > tap the Settings icon at the top and select the lowest available "Full HD (1080p) at 30 fps". Tap “More settings” then select “...Advanced” and make sure that “Store videos efficiently” toggle is turned off to make the video format compatible with the Spiral Notebook mobile and web app.
 
 ### 4.2.1 Videos from Gallery
 * To add videos from the phone, tap the “Choose Video(s)” button. (Figure 2.4)
