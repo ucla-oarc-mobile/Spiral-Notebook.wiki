@@ -388,6 +388,22 @@ Figure 6.2
 
 ![Copy shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20shared%20artifact.png)
 
+Figure 6.3
+
+3. Select the shared portfolio then click the "Complete Copy" button. (Figure 6.4)
+
+![Copy to other shared portfolio](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20to%20other%20shared%20portfolio.png)
+
+Figure 6.4
+
+4. Tap "Ok" on the confirmation popup. (Figure 6.5)
+
+Figure 6.5
+
+5. Make changes to the copied shared artifact, if applicable. Click the "Save" button. (Figure 6.6)
+
+Figure 6.6
+
 ### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
 #### 3.5.3.1 Adding New Comments
