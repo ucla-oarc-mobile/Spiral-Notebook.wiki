@@ -384,6 +384,8 @@ Figure 6.2
 
 **Note:** You will receive an "Edit Conflict" warning message if another user has made changes after you have opened the artifact for editing. To overwrite their changes with yours, select "Yes" otherwise select "No". If you opted not to overwrite, make sure to copy and paste your changes to another word/note application to avoid data loss. Then refresh/reload the shared artifact to get the latest changes from others, by clicking the refresh button of the web browser. Copy the changes from another word/note application then paste it to the shared artifact. (Figure 6.3)
 
+![Edit conflict warning](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Edit%20conflict%20warning.png)
+
 Figure 6.3
 
 ### 3.5.3 Copying Shared Artifacts to Another Shared Portfolio
