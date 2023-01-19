@@ -399,15 +399,19 @@ Figure 6.1.1
 
 Figure 6.2
 
-2. To make changes to the artifact, tap the “Edit >” button of the uploads or responses. Tap the “Save” button to apply the changes or “Cancel” button to ignore it. (Figure 6.3)
-
-**Note:** Scroll down on the page to see more responses. 
+2. To make changes to the artifact, tap the “Edit >” button of the uploads or responses. Tap the “Save” button to apply the changes or “Cancel” button to ignore it. Scroll down to edit more responses.(Figure 6.3.1)
 
 ![Edit Shared Artifact Uploads](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactUploads.png)
 ![Edit Shared Artifact Responses](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedArtifactResponses.png)
 ![Save Shared Artifact Changes](https://github.com/ucla/Spiral-Notebook/blob/main/SaveSharedArtifactChanges.png)
 
-Figure 6.3
+Figure 6.3.1
+
+**Note:** You will receive an "Edit Conflict" warning message if another user has made changes to the artifact question you opened for editing. To overwrite their changes with yours, select "Save Anyway" otherwise select "Don't Save". If you opted not to overwrite, make sure to copy and paste your changes to another word/note application to avoid data loss. Then cancel the editing, select "Discard changes", go back to the Home page and do a pull-down refresh to get the latest changes from others. Copy the changes from another word/note application then paste it to the shared artifact. (Figure 6.3.2)
+
+
+
+Figure 6.3.2
 
 3. To delete a shared artifact, tap the trash bin icon on the upper right corner then select "Delete" on the confirmation popup. (Figure 6.4)
 
