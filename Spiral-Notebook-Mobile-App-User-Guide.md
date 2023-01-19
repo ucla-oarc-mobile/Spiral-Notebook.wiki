@@ -419,6 +419,20 @@ Figure 6.4
 
 4. Repeat the steps above to edit or delete a shared artifact.
 
+## 7.3 Copying Shared Artifacts to Another Shared Portfolio
+
+1. Open the shared artifact you want to copy to another shared portfolio. (Figure 6.5)
+
+Figure 6.5
+
+2. Under the "Artifact Summary" section, tap the "Copy Snapshot to New Shared Portfolio..." link. (Figure 6.6)
+
+Figure 6.6
+
+3. Select the shared portfolio then tap the "Complete Copy" button. (Figure 6.7)
+
+Figure 6.7
+
 ## 7.3 Managing Comments and Reactions
 
 ### 7.3.1 Viewing Comments and Reactions
