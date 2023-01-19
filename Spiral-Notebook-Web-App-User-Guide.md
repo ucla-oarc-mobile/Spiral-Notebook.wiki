@@ -255,7 +255,7 @@ Figure 4.4
 
 Figure 4.5
 
-3.4.1 Deleting Shared Portfolios
+### 3.4.1 Deleting Shared Portfolios
 * First make sure that the shared portfolio does not have any shared artifacts in it, if there is any delete them first. After clicking the Edit button of the shared portfolio, click the “Delete shared portfolio” button on the upper right corner of the page and then select “Yes”. (Figure 4.6)
 
 ![Delete Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Shared%20Portfolio.png)
