@@ -138,7 +138,7 @@ Figure 2.15
 Figure 2.16
 
 # 3. Managing Shared Portfolios
-## 3.1 Creating New Shared Portfolios as a PLC Lead
+## 3.1 Creating New Shared Portfolios as a PLC Lead and Researcher
 1. Go to Shared Portfolios and then click the “Create New Shared Portfolio” button. (Figure 3.0)
 
 ![Shared Portfolios](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedPortfolios.png)
@@ -248,7 +248,7 @@ Figure 4.3.B
 ![Leave Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/LeaveSharedPortfolio.png)
 
 Figure 4.4
-## 3.4. Editing and Deleting Shared Portfolios as a PLC Lead
+## 3.4. Editing and Deleting Shared Portfolios as a PLC Lead and Researcher
 * Click the “Edit” button of the shared portfolio. (Figure 4.5)
 
 ![Edit Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/EditSharedPortfolio.png)
@@ -256,8 +256,7 @@ Figure 4.4
 Figure 4.5
 
 3.4.1 Deleting Shared Portfolios
-* To delete a shared portfolio, click the “Delete shared portfolio” button on the upper right corner of the page and then select “Yes”. (Figure 4.6)
-**Note:** You can only delete shared portfolios without artifacts.
+* First make sure that the shared portfolio does not have any shared artifacts in it, if there is any delete them first. After clicking the Edit button of the shared portfolio, click the “Delete shared portfolio” button on the upper right corner of the page and then select “Yes”. (Figure 4.6)
 
 ![Delete Shared Portfolio](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Shared%20Portfolio.png)
 
