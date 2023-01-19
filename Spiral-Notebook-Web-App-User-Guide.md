@@ -466,62 +466,62 @@ Figure 7.0
 
 **Note:** You can only delete your own reactions and not others.
 
-3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 7.1)
+3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 7.0)
 # 4. Managing Invitations to Join Shared Portfolios
 ## 4.1 Viewing Shared Portfolio Invitations and Artifacts
 1. On the Portfolio Dashboard page, scroll down to view the Invitations to Join Shared Portfolios list. 
-2. Select an invitation. (Figure 6.6)
+2. Select an invitation. (Figure 7.1)
 
 ![Web Invitations Table](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Invitations%20Table.png)
 
-Figure 6.6
+Figure 7.1
 
 3. More information about the shared portfolio appears in the Summary section.
-4. To view one shared artifact, select it from the Artifacts list. (Figure 6.7) 
+4. To view one shared artifact, select it from the Artifacts list. (Figure 7.2) 
 
 ![Invitation Details Page](https://github.com/ucla/Spiral-Notebook/blob/main/Invitation%20Details%20Page.png)
 
-Figure 6.7
+Figure 7.2
 
-5. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list. (Figure 6.8)
+5. To view two shared artifacts side by side, click the “Compare” checkbox and then select two artifacts from the list. (Figure 7.3)
 
 ![Web Compare Shared Artifacts](https://github.com/ucla/Spiral-Notebook/blob/main/WebCompareSharedArtifacts.png)
 
-Figure 6.8
+Figure 7.3
 
 ## 4.2 Accepting Invitations
-1. To join a shared portfolio, click the “Accept invitation” button. (Figure 6.9)
+1. To join a shared portfolio, click the “Accept invitation” button. (Figure 7.4)
 
 ![Accept Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Accept%20Invitation.png)
 
-Figure 6.9
+Figure 7.4
 
 ## 4.3 Declining Invitations
-1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 7.0)
+1. To decline an invitation to a shared portfolio, click the “Delete invitation” button and then click “Yes” button. (Figure 7.5)
 
 ![Delete Invitation](https://github.com/ucla/Spiral-Notebook/blob/main/Delete%20Invitation.png)
 
-Figure 7.0
+Figure 7.5
 
 # 5. Sending Web App Feedback
 
-* Help us make this app better. If you have any feedback or issues please submit a bug report by clicking the “Give Feedback” button at the bottom of any page (Figure 7.1). Fill in the SPIRAL App Feedback Form and then click the “Submit” button (Figure 7.2)
+* Help us make this app better. If you have any feedback or issues please submit a bug report by clicking the “Give Feedback” button at the bottom of any page (Figure 7.6). Fill in the SPIRAL App Feedback Form and then click the “Submit” button (Figure 7.7)
 
 ![Give Feedback](https://github.com/ucla/Spiral-Notebook/blob/main/WebGiveFeedback.png)
 
-Figure 7.1
+Figure 7.6
 
 ![Feedback Form](https://github.com/ucla/Spiral-Notebook/blob/main/WebFeedbackForm.png)
 
-Figure 7.2
+Figure 7.7
 
 # 6. Logging Out of the Web App
 
-* Click your name on the upper right corner of the page and then click “Log Out”. (Figure 7.3)
+* Click your name on the upper right corner of the page and then click “Log Out”. (Figure 7.8)
 
 ![Log Out](https://github.com/ucla/Spiral-Notebook/blob/main/WebLogout.png)
 
-Figure 7.3
+Figure 7.8
 
 
 
