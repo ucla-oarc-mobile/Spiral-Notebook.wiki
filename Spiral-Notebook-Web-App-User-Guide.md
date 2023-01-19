@@ -398,9 +398,13 @@ Figure 6.4
 
 4. Tap "Ok" on the confirmation popup. (Figure 6.5)
 
+![Copied shared artifact confirmation message](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copied%20shared%20artifact%20message.png)
+
 Figure 6.5
 
 5. Make changes to the copied shared artifact, if applicable. Click the "Save" button. (Figure 6.6)
+
+![Save copied shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Save%20copied%20shared%20artifact.png)
 
 Figure 6.6
 
