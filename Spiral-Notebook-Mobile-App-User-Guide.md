@@ -423,13 +423,19 @@ Figure 6.4
 
 1. Open the shared artifact you want to copy to another shared portfolio. (Figure 6.5)
 
+![shared artifacts list](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Mobile%20Shared%20Artifacts%20List.PNG)
+
 Figure 6.5
 
 2. Under the "Artifact Summary" section, tap the "Copy Snapshot to New Shared Portfolio..." link. (Figure 6.6)
 
+![copy shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Mobile%20Copy%20to%20Shared%20Artifact.PNG)
+
 Figure 6.6
 
 3. Select the shared portfolio then tap the "Complete Copy" button. (Figure 6.7)
+
+![copy to other shared portfolio](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Mobile%20Copy%20to%20Other%20Shared%20Portfolio.PNG)
 
 Figure 6.7
 
