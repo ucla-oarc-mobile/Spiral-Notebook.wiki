@@ -383,7 +383,11 @@ Figure 6.1
 Figure 6.2
 
 ### 3.5.3 Copying Shared Artifacts to Another Shared Portfolio
-1. 
+1. Open the shared artifact you want to copy to another shared portfolio. 
+2. Scroll to the bottom of the shared artifact then click the "Copy To" button. (Figure 6.3)
+
+ 
+
 
 ### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
