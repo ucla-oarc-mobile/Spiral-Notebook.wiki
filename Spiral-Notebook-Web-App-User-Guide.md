@@ -382,6 +382,9 @@ Figure 6.1
 
 Figure 6.2
 
+### 3.5.3 Copying Shared Artifacts to Another Shared Portfolio
+1. 
+
 ### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
 #### 3.5.3.1 Adding New Comments
