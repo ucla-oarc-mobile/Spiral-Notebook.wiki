@@ -414,20 +414,20 @@ Figure 6.6
 
 Figure 6.7
 
-### 3.5.3 Managing Comments and Reactions to Shared Artifacts
+### 3.5.4 Managing Comments and Reactions to Shared Artifacts
 
-#### 3.5.3.1 Adding New Comments
+#### 3.5.4.1 Adding New Comments
 
 1. Open a shared artifact where you want to add a comment to. 
-2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 6.3)
+2. Scroll all the way down until you see the “Write a comment…” text box and type in your comment. Tap the “Save” button. (Figure 6.8)
 
 ![Web Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifactComments.png)
 
-Figure 6.3
+Figure 6.8
 
 3. To add new comments/replies to other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. 
 
-#### 3.5.3.2 Editing and Deleting Comments
+#### 3.5.4.2 Editing and Deleting Comments
 
 1. Tap the “Edit” button of the comment you want to edit or delete. 
 
@@ -438,25 +438,25 @@ Figure 6.3
 
 **Note:** You can only delete your own comment and not others.
 
-4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 6.4)
+4. To edit/delete comments on other shared artifacts, select from the Artifacts list and repeat steps 1 to 3. (Figure 6.9)
 
 ![Web Shared Artifact](https://github.com/ucla/Spiral-Notebook/blob/main/WebSharedArtifact.png)
 
-Figure 6.4
+Figure 6.9
 
-#### 3.5.3.3 Adding New Reactions
+#### 3.5.4.3 Adding New Reactions
 
-1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction, see the meaning of each reactions below. (Figure 6.5)
+1. Open a shared artifact where you want to add a reaction to. Tap the add emoji icon on top of the artifact and then select the reaction, see the meaning of each reactions below. (Figure 7.0)
 
 ![Reaction Emoji Legend](https://github.com/ucla/Spiral-Notebook/blob/main/Web%20Reaction%20Legend.png)
 
 ![Web Add Reaction](https://github.com/ucla/Spiral-Notebook/blob/main/WebAddReaction.png)
 
-Figure 6.5
+Figure 7.0
 
 2. To add new reactions to other shared artifacts, select from the Artifacts list and repeat the previous step.
 
-#### 3.5.3.4 Editing and Deleting Reactions
+#### 3.5.4.4 Editing and Deleting Reactions
 
 1. To edit your reaction, tap the add emoji icon on top of the artifact and then select a different reaction. 
 
@@ -466,7 +466,7 @@ Figure 6.5
 
 **Note:** You can only delete your own reactions and not others.
 
-3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 6.5)
+3.To edit/delete a reaction on other shared artifacts, select a different one from the Artifacts list and repeat steps 1 and 2. (Figure 7.1)
 # 4. Managing Invitations to Join Shared Portfolios
 ## 4.1 Viewing Shared Portfolio Invitations and Artifacts
 1. On the Portfolio Dashboard page, scroll down to view the Invitations to Join Shared Portfolios list. 
