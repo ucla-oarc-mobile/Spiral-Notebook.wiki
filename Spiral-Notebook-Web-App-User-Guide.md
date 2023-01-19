@@ -382,31 +382,35 @@ Figure 6.1
 
 Figure 6.2
 
-### 3.5.3 Copying Shared Artifacts to Another Shared Portfolio
-1. Open the shared artifact you want to copy to another shared portfolio. 
-2. Scroll to the bottom of the shared artifact then click the "Copy To" button. (Figure 6.3)
-
-![Copy shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20shared%20artifact.png)
+**Note:** You will receive an "Edit Conflict" warning message if another user has made changes after you have opened the artifact for editing. To overwrite their changes with yours, select "Yes" otherwise select "No". If you opted not to overwrite, make sure to copy and paste your changes to another word/note application to avoid data loss. Then refresh/reload the shared artifact to get the latest changes from others, by clicking the refresh button of the web browser. Copy the changes from another word/note application then paste it to the shared artifact. (Figure 6.3)
 
 Figure 6.3
 
-3. Select the shared portfolio then click the "Complete Copy" button. (Figure 6.4)
+### 3.5.3 Copying Shared Artifacts to Another Shared Portfolio
+1. Open the shared artifact you want to copy to another shared portfolio. 
+2. Scroll to the bottom of the shared artifact then click the "Copy To" button. (Figure 6.4)
 
-![Copy to other shared portfolio](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20to%20other%20shared%20portfolio.png)
+![Copy shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20shared%20artifact.png)
 
 Figure 6.4
 
-4. Tap "Ok" on the confirmation popup. (Figure 6.5)
+3. Select the shared portfolio then click the "Complete Copy" button. (Figure 6.5)
 
-![Copied shared artifact confirmation message](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copied%20shared%20artifact%20message.png)
+![Copy to other shared portfolio](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copy%20to%20other%20shared%20portfolio.png)
 
 Figure 6.5
 
-5. Make changes to the copied shared artifact, if applicable. Click the "Save" button. (Figure 6.6)
+4. Tap "Ok" on the confirmation popup. (Figure 6.6)
+
+![Copied shared artifact confirmation message](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Copied%20shared%20artifact%20message.png)
+
+Figure 6.6
+
+5. Make changes to the copied shared artifact, if applicable. Click the "Save" button. (Figure 6.7)
 
 ![Save copied shared artifact](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Save%20copied%20shared%20artifact.png)
 
-Figure 6.6
+Figure 6.7
 
 ### 3.5.3 Managing Comments and Reactions to Shared Artifacts
 
