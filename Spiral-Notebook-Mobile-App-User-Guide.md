@@ -542,18 +542,18 @@ Figure 7.6
 **Note:** If you are on the Notifications page for quite some time, navigate away from it then back to refresh the list.
 
 # 9. Logging Out of the App
-1. Tap the “Settings” icon on the footer navigation bar which appears on the Home, Contact and Notifications page. (Figure 7.3)
-2. Tap “Log Out”. (Figure 7.4)
+1. Tap the “Settings” icon on the footer navigation bar which appears on the Home, Contact and Notifications page. (Figure 7.5)
+2. Tap “Log Out”. (Figure 7.7)
 
 ![Settings](https://github.com/ucla/Spiral-Notebook/blob/main/Settings.png)
 
-Figure 7.4
+Figure 7.7
 
-3. Select “Confirm”. (Figure 7.5)
+3. Select “Confirm”. (Figure 7.8)
 
 ![Confirm log out](https://github.com/ucla/Spiral-Notebook/blob/main/Confirm%20Log%20Out.png)
 
-Figure 7.5
+Figure 7.8
 
 # 10. Getting Help on Using the App
 * Tap "Help" from the bottom navigation bar
