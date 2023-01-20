@@ -407,11 +407,15 @@ Figure 6.2
 
 Figure 6.3.1
 
-**Note:** You will receive an "Edit Conflict" warning message if another user has made changes to the artifact question you opened for editing. To overwrite their changes with yours, select "Save Anyway" otherwise select "Don't Save". If you opted not to overwrite, make sure to copy and paste your changes to another word/note application to avoid data loss. Then cancel the editing, select "Discard changes", go back to the Home page and do a pull-down refresh to get the latest changes from others. Copy the changes from another word/note application then paste it to the shared artifact. (Figure 6.3.2)
+**Note:** You will receive an "Edit Conflict" warning message if another user has made changes to the artifact question you opened for editing (Figure 6.3.2). To overwrite their changes with yours, select "Save Anyway" otherwise select "Don't Save". If you opted not to overwrite, make sure to copy and paste your changes to another word/note application to avoid data loss. Then cancel the editing, select "Discard changes" (Figure 6.3.3), go back to the Home page and do a pull-down refresh to get the latest changes from others. Copy the changes from another word/note application then paste it to the shared artifact. 
 
-
+![edit conflict warning](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Mobile%20Edit%20conflict%20warning.PNG)
 
 Figure 6.3.2
+
+![discard changes](https://github.com/ucla-oarc-mobile/Spiral-Notebook/blob/main/Mobile%20Discard%20Changes.PNG)
+
+Figure 6.3.3
 
 3. To delete a shared artifact, tap the trash bin icon on the upper right corner then select "Delete" on the confirmation popup. (Figure 6.4)
 
@@ -443,47 +447,47 @@ Figure 6.6
 
 Figure 6.7
 
-## 7.3 Managing Comments and Reactions
+## 7.4 Managing Comments and Reactions
 
-### 7.3.1 Viewing Comments and Reactions
+### 7.4.1 Viewing Comments and Reactions
 
-1. After selecting a shared portfolio, tap the artifact to open and then tap the “Comments” button  (Figure 6.5)
+1. After selecting a shared portfolio, tap the artifact to open and then tap the “Comments” button  (Figure 6.8)
 
 ![Shared Artifact Comments](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifactDetails.png)
 
-Figure 6.5
+Figure 6.8
 
-2. Reactions made on the shared artifact appear with a count next to the emoji while comments are listed in chronological order. Tap the back arrow button to view other comments/reactions of other shared artifacts. (Figure 6.6)
+2. Reactions made on the shared artifact appear with a count next to the emoji while comments are listed in chronological order. Tap the back arrow button to view other comments/reactions of other shared artifacts. (Figure 6.9)
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
-Figure 6.6
+Figure 6.9
 
-### 7.3.2 Adding Comments and Replies
+### 7.4.2 Adding Comments and Replies
 1. Open a shared artifact where you want to add a comment and/or reaction to.
 2. Tap the “Comments” button. 
 3. To add a reaction, tap the emoji
-4. To add a new comment, tap the “Add Comment” button. Enter your comments in the box then tap the “Save” button.  (Figure 6.7)
+4. To add a new comment, tap the “Add Comment” button. Enter your comments in the box then tap the “Save” button.  (Figure 7.0)
 
 ![Add Comment](https://github.com/ucla/Spiral-Notebook/blob/main/AddComment.png)
 
-Figure 6.7
+Figure 7.0
 
-5. Tap the back arrow button to add comments and/or reactions  to other shared artifacts. (Figure 6.8)
+5. Tap the back arrow button to add comments and/or reactions  to other shared artifacts. (Figure 7.1)
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
-Figure 6.8
+Figure 7.1
 
-### 7.3.3 Editing and Deleting Comments
+### 7.4.3 Editing and Deleting Comments
 
-1. Tap the “Edit” button of the comment you want to edit or delete. (Figure 6.9)
+1. Tap the “Edit” button of the comment you want to edit or delete. (Figure 7.2)
 
 **Note:** You can only edit your own comments and not others.
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
-Figure 6.9
+Figure 7.2
 
 2. Make your changes in the text box and then tap the “Save” button to apply the changes or “Cancel” button to ignore them.
 3. Tap the “Delete Comment” to remove your comment from the shared artifact.
@@ -491,25 +495,25 @@ Figure 6.9
 **Note:** You can only delete your own comments and not others.
 4. Tap the back arrow button to edit/delete comments on other shared artifacts. 
 
-### 7.3.4 Adding Reactions
+### 7.4.4 Adding Reactions
 
-1. Open a shared artifact where you want to add a reaction and then tap the “Comments” button. (Figure 7.0)
+1. Open a shared artifact where you want to add a reaction and then tap the “Comments” button. (Figure 7.3)
 
 ![Comments](https://github.com/ucla/Spiral-Notebook/blob/main/SharedArtifactDetails.png)
 
-Figure 7.0
+Figure 7.3
 
-2. Tap the reaction emoji to add, see the meaning of each below (a count will increase which indicates the adding of the reaction to the shared artifact).
+2. Tap the reaction emoji to add, see the meaning of each below. A count will increase which indicates the adding of the reaction to the shared artifact. (Figure 7.4)
 
 ![Reaction Emoji Legend](https://github.com/ucla/Spiral-Notebook/blob/main/Mobile%20Reaction%20Legend.png)
 
 ![Reactions and Comments](https://github.com/ucla/Spiral-Notebook/blob/main/ReactionsAndComments.png)
 
-Figure 7.1
+Figure 7.4
 
 3. Tap the back arrow button to add reaction to other shared artifacts. 
 
-### 7.3.5 Editing and Deleting Reactions
+### 7.4.5 Editing and Deleting Reactions
 
 1. To edit your reaction, tap the current and then tap a different reaction emoji.
 
@@ -522,18 +526,18 @@ Figure 7.1
 3. Tap the back arrow button to edit/delete your reaction from other shared artifacts.
 
 # 8. Viewing App Notifications
-1. Tap the “Notifications” icon on the footer navigation bar which appears on the Home, Contact and Settings page. (Figure 7.2)
+1. Tap the “Notifications” icon on the footer navigation bar which appears on the Home, Contact and Settings page. (Figure 7.5)
 
 ![Notifications icon on the footer nav](https://github.com/ucla/Spiral-Notebook/blob/main/MobileNewHomePage.PNG)
 
-Figure 7.2
+Figure 7.5
 
 2. Wait for the app to finish fetching the notifications.
-3. Tap the notification to open. (Figure 7.3)
+3. Tap the notification to open. (Figure 7.6)
 
 ![Notifications List](https://github.com/ucla/Spiral-Notebook/blob/main/Notifications.png)
 
-Figure 7.3
+Figure 7.6
 
 **Note:** If you are on the Notifications page for quite some time, navigate away from it then back to refresh the list.
 
